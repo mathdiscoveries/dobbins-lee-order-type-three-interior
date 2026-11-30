@@ -18,12 +18,12 @@ sources:
   - title: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
+    id: "https://doi.org/10.5281/zenodo.24692257"
     type: paper
-    location: "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
+    location: "https://doi.org/10.5281/zenodo.24692257"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
   - title: "Oriented matroids"
     authors:
       - "Jürgen Richter-Gebert"
