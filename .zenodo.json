@@ -1,0 +1,61 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate",
+  "description": "A simple abstract order type with exactly 3 interior points can fail to have a planar realization, answering Question 4.5 of Dobbins and Lee. We give a sign table on 12 labels and prove that it defines a simple abstract order type. Hull edges, isolating covectors and enclosing triangles give the same 9 extreme and 3 interior labels. No configuration of real points realizes the table. Each of 31 Grassmann–Plücker inequalities compares two products of absolute determinants. Multiplying the inequalities counts every determinant equally often on both sides and gives M>M. Reversing the orientation of the interior triple gives a realizable order type. Explicit integer coordinates agree with the original table on 219 of its 220 sorted triples. An example announced by Scheucher is reported in a survey to admit no biquadratic final polynomial. Its interior-point count is unspecified, and we claim neither priority nor minimality. Archive and companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "discrete geometry",
+    "abstract order types",
+    "oriented matroids",
+    "biquadratic final polynomial"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://portal.fis.tum.de/en/publications/oriented-matroids/",
+      "relation": "references",
+      "resource_type": "publication-section"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/S0195-6698(13)80052-2",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1204.0645",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2206.01253",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/math/0510500",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2503.02336",
+      "relation": "references",
+      "resource_type": "publication-preprint"
+    }
+  ],
+  "notes": "Unrefereed. The credited author built and directed the AI research agents that generated and checked this formalization. No human mathematician has yet refereed the proof."
+}

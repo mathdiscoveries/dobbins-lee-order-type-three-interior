@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
+  description: "A simple abstract order type with exactly 3 interior points can fail to have a planar realization, answering Question 4.5 of Dobbins and Lee. We give a sign table on 12 labels and prove that it defines a simple abstract order type. Hull edges, isolating covectors and enclosing triangles give the same 9 extreme and 3 interior labels. No configuration of real points realizes the table. Each of 31 Grassmann–Plücker inequalities compares two products of absolute determinants. Multiplying the inequalities counts every determinant equally often on both sides and gives M>M. Reversing the orientation of the interior triple gives a realizable order type. Explicit integer coordinates agree with the original table on 219 of its 220 sorted triples. An example announced by Scheucher is reported in a survey to admit no biquadratic final polynomial. Its interior-point count is unspecified, and we claim neither priority nor minimality. Archive and companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.MG"]
+  msc2020: ["52C40", "52C30", "05B35", "68V15"]
+
+sources:
+  - title: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
+    type: paper
+    location: "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  - title: "Oriented matroids"
+    authors:
+      - "Jürgen Richter-Gebert"
+      - "Günter M. Ziegler"
+    id: "https://portal.fis.tum.de/en/publications/oriented-matroids/"
+    type: paper
+    location: "Chapter 6 in Handbook of Discrete and Computational Geometry, 3rd ed., pp. 159–184 (2017); editor-hosted full text https://www.csun.edu/~ctoth/Handbook/chap6.pdf"
+    relationship: independently-proves
+    author_endorsement: not-contacted
+    note: "Chapter 6 (Section 6.2.3) read in full via the editor-hosted PDF. Standard reference for chirotope sign axioms, planar orientation determinants, Grassmann-Pluecker relations, and realizability; Lemmas grassmann_plucker_det, threeTermGP_implies_generalGP, and threeTermGP_implies_exchangeB2 prove the planar three-term determinant identity and uniform rank-3 chirotope axiom equivalences."
+  - title: "On the finding of final polynomials"
+    authors:
+      - "Jürgen Bokowski"
+      - "Jürgen Richter"
+    id: "https://doi.org/10.1016/S0195-6698(13)80052-2"
+    type: paper
+    location: "European Journal of Combinatorics 11 (1990), 21–34; author scan https://science-to-touch.com/Articles/jrg/05_BFP.pdf, Section 2 (Definition 2.2 and Lemma 2.1)"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Full text of the author manuscript read. Definition 2.2 and Lemma 2.1 give the balanced-product criterion showing non-realizability whenever paired biquadratic inequalities have equal bracket multisets across both sides. Theorem u0095_not_realizable adapts this criterion using the companion paper's specific 31-line certificate u0095Cert and formalizes the resulting contradiction directly in DobbinsLeeOrderTypeThreeInterior/Certificate.lean."
+  - title: "Complete enumeration of small realizable oriented matroids"
+    authors:
+      - "Komei Fukuda"
+      - "Hiroyuki Miyata"
+      - "Sonoko Moriyama"
+    id: "https://arxiv.org/abs/1204.0645"
+    type: paper
+    location: "arXiv:1204.0645v2, Definition 2.1 and Definition 2.2 (2012); Discrete & Computational Geometry 49 (2013), 359–381, journal numbering [to check]"
+    relationship: adapts
+    author_endorsement: not-contacted
+    note: "Extended author version arXiv:1204.0645v2 and 2010 CCCG proceedings paper read in full (journal edition unread [to check]). Adapts Definition 2.1(c)'s sign-implication exchange formulation (converted to the uniform equality axiom SatisfiesExchangeB2 in Defs.lean and verified in Lemma threeTermGP_implies_exchangeB2) and uniformity (Definition 2.2)."
+  - title: "Inscribable order types"
+    authors:
+      - "Michael Gene Dobbins"
+      - "Seunghun Lee"
+    id: "https://arxiv.org/abs/2206.01253"
+    type: paper
+    location: "arXiv:2206.01253v2, Section 4.3, Question 4.5 (p. 25)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Poses Question 4.5 (arXiv v2 read in full; journal version in Discrete Comput. Geom. 72 (2024) unread [to check]). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Scheucher announced a 12-point non-realizable uniform rank-3 oriented matroid without a biquadratic final polynomial (reported in Oriented Matroids Today DS4 v4, Section 3.4); no priority is claimed over that announcement."
+  - title: "Every non-Euclidean oriented matroid admits a biquadratic final polynomial"
+    authors:
+      - "Komei Fukuda"
+      - "Sonoko Moriyama"
+      - "Hiroki Nakayama"
+    id: "https://arxiv.org/abs/math/0510500"
+    type: paper
+    location: "arXiv:math/0510500v1 (2005)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Existence and historical background on biquadratic final polynomials; the specific balanced-product criterion adapted in u0095_not_realizable is from Bokowski and Richter (1990) applied to the companion paper's 31 certificate rows."
+  - title: "NumPSLA: an experimental research tool for pseudoline arrangements and order types"
+    authors:
+      - "Günter Rote"
+    id: "https://arxiv.org/abs/2503.02336"
+    type: paper
+    location: "arXiv:2503.02336 (2025)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background enumeration of abstract order types by number of points and convex-hull size (1,683,531 types on 12 points with 9 extreme points); uniqueness and minimality are not claimed in this package."
+
+related_formalizations: []
+
+status:
+  scope: "Pure-kernel Lean 4 formalization (zero sorry, zero native_decide, standard axioms only). Main results: 5 of 5 in Lean (100%); abstract claims: 6 of 6 in Lean (100%)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI research agents built and directed by Tyler B. Hughes"
+      tool_setup: "AI research agents built and directed by Tyler B. Hughes using Lean 4.35.0 and Mathlib v4.35.0."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+      prompting_notes: "Statement-first Lean 4 formalization with cross-model blind back-translation and fidelity audit."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None. All 11 compared statements match the companion paper at exact fidelity (verified by cross-model blind back-translation and audit)."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review agents directed by Tyler B. Hughes"
+  notes: "Checked locally via DobbinsLeeOrderTypeThreeInterior/Verify.lean (48 public declarations; zero sorry, zero native_decide, standard axioms only) and DobbinsLeeOrderTypeThreeInterior/Sanity.lean (56 non-vacuity and definition calibration theorems). No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "DobbinsLeeOrderTypeThreeInteriorChallenge"
+  theorems:
+    - name: "u0095Chi_matches_str"
+      informal: "Restricting u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the 220-character sign string u0095Str (Proposition 6)."
+    - name: "grassmann_plucker_det"
+      informal: "Exact 3-term Grassmann-Pluecker determinant identity [xab][xcd] - [xac][xbd] + [xad][xbc] = 0 for all five points in R^2 (Lemma 7)."
+    - name: "threeTermGP_implies_generalGP"
+      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the general 4-term Grassmann-Pluecker condition (Lemma 8)."
+    - name: "threeTermGP_implies_exchangeB2"
+      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the full rank-3 chirotope exchange axiom B2 (Lemma 9)."
+    - name: "u0095_is_simple_abstract_order_type"
+      informal: "u0095Chi is a simple abstract order type on Fin 12: alternating, simple, 3-term GP, general 4-term GP, exchange axiom B2, circuit-acyclic, and containing the all-plus covector (Theorem 1)."
+    - name: "u0095_extreme_and_interior"
+      informal: "Under all three equivalent definitions (hull-edge extremality, covector isolation, and triangle containment), u0095Chi has extreme points 0..8 and exactly 3 interior points 9, 10, 11 (Theorem 2)."
+    - name: "u0095_not_realizable"
+      informal: "No 12-point configuration in R^2 realizes u0095Chi, proved via a 31-inequality biquadratic final polynomial with exact 62-factor cancellation (Theorem 3)."
+    - name: "u0095_mirror_not_realizable"
+      informal: "No 12-point configuration in R^2 realizes the mirror image -u0095Chi (Corollary 4)."
+    - name: "dobbins_lee_question_4_5_false"
+      informal: "Negative resolution of Question 4.5 of Dobbins and Lee (arXiv:2206.01253v2): it is false that every simple abstract order type with exactly 3 interior points (under each of the three definitions) is realizable in R^2 (Theorem 5)."
+    - name: "nearMiss_realizes_neighbour"
+      informal: "The explicit 12 integer points nearMissPoints realize the 1-sign-flipped neighbour u0095NeighbourChi, which is itself a valid simple abstract order type (Proposition 10)."
+    - name: "nearMiss_agrees_except_9_10_11"
+      informal: "nearMissPoints agrees in orientation with u0095Chi on 219 of 220 sorted triples, disagreeing exclusively on (9, 10, 11) where the orientation determinant is +6 vs sign -1 (Proposition 11)."

@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.u0095Chi_matches_str",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.grassmann_plucker_det",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.threeTermGP_implies_generalGP",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.threeTermGP_implies_exchangeB2",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.u0095_is_simple_abstract_order_type",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.u0095_extreme_and_interior",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.u0095_not_realizable",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.u0095_mirror_not_realizable",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.dobbins_lee_question_4_5_false",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.nearMiss_realizes_neighbour",
+    "DobbinsLeeOrderTypeThreeInteriorChallenge.nearMiss_agrees_except_9_10_11"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

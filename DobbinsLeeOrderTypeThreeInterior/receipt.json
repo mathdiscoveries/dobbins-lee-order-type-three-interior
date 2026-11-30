@@ -1,0 +1,1110 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "verify_file": "DobbinsLeeOrderTypeThreeInterior/Verify.lean",
+  "declarations_verified": 48,
+  "axioms_stdout_sha256": "2d3f666a195bdcc34afd4656339d96bbd82a9a6711850f6dfdd449c52ab59344",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Spec.lean",
+      "line": 142,
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.isolatingVec",
+      "snippet": "fun r => if r = p then -1 else 1",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 209,
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "snippet": "if c.val < b.val then -u0095SortedSign a c b else 0",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Spec.lean",
+      "line": 228,
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "snippet": "if sameTripleSet a b c 9 10 11 then -u0095Chi a b c else u0095Chi a b c",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 11,
+    "exact_lean_claims": 11,
+    "counts_by_fidelity": {
+      "exact": 11,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "g11_summary": "11 of 11 claims exact in Lean",
+    "auditors_count": 1,
+    "errors": []
+  },
+  "fidelity_evidence_sha256": "0b25b7b6c0fa1df976e516929185ff80b032703795275fbbc66a8158ecf622dc",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "DobbinsLeeOrderTypeThreeInterior.alt_self_12": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → ∀ (a c : Fin n), Eq (chi a a c) 0",
+      "DobbinsLeeOrderTypeThreeInterior.alt_self_23": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → ∀ (a b : Fin n), Eq (chi a b b) 0",
+      "DobbinsLeeOrderTypeThreeInterior.alt_self_13": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → ∀ (a b : Fin n), Eq (chi a b a) 0",
+      "DobbinsLeeOrderTypeThreeInterior.alt_swap12": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     ∀ (a b c : Fin n), Eq (chi b a c) (Int.instNegInt.neg (chi a b c))",
+      "DobbinsLeeOrderTypeThreeInterior.alt_swap23": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     ∀ (a b c : Fin n), Eq (chi a c b) (Int.instNegInt.neg (chi a b c))",
+      "DobbinsLeeOrderTypeThreeInterior.alt_simple_range": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi →       ∀ (a b c : Fin n), Or (Eq (chi a b c) 0) (Or (Eq (chi a b c) 1) (Eq (chi a b c) (-1)))",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": "Eq (DobbinsLeeOrderTypeThreeInterior.renderSortedSigns DobbinsLeeOrderTypeThreeInterior.u0095Chi)   DobbinsLeeOrderTypeThreeInterior.u0095Str",
+      "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign_pm1": "∀ (a b c : Fin 12),   Or (Eq (DobbinsLeeOrderTypeThreeInterior.u0095SortedSign a b c) 1)     (Eq (DobbinsLeeOrderTypeThreeInterior.u0095SortedSign a b c) (-1))",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_alternating": "DobbinsLeeOrderTypeThreeInterior.IsAlternating DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": "∀ (x a b c d : Prod Real Real),   Eq     (instHAdd.hAdd       (instHSub.hSub         (instHMul.hMul (DobbinsLeeOrderTypeThreeInterior.orientDet x a b)           (DobbinsLeeOrderTypeThreeInterior.orientDet x c d))         (instHMul.hMul (DobbinsLeeOrderTypeThreeInterior.orientDet x a c)           (DobbinsLeeOrderTypeThreeInterior.orientDet x b d)))       (instHMul.hMul (DobbinsLeeOrderTypeThreeInterior.orientDet x a d)         (DobbinsLeeOrderTypeThreeInterior.orientDet x b c)))     0",
+      "DobbinsLeeOrderTypeThreeInterior.affine_circuit_det": "∀ (a b c d : Prod Real Real),   Eq     (instHSub.hSub       (instHAdd.hAdd         (instHSub.hSub (DobbinsLeeOrderTypeThreeInterior.orientDet b c d)           (DobbinsLeeOrderTypeThreeInterior.orientDet a c d))         (DobbinsLeeOrderTypeThreeInterior.orientDet a b d))       (DobbinsLeeOrderTypeThreeInterior.orientDet a b c))     0",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet_swap12": "∀ (p q r : Prod Real Real),   Eq (DobbinsLeeOrderTypeThreeInterior.orientDet q p r)     (Real.instNeg.neg (DobbinsLeeOrderTypeThreeInterior.orientDet p q r))",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet_swap23": "∀ (p q r : Prod Real Real),   Eq (DobbinsLeeOrderTypeThreeInterior.orientDet p r q)     (Real.instNeg.neg (DobbinsLeeOrderTypeThreeInterior.orientDet p q r))",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet_reflect": "∀ (p q r : Prod Real Real),   Eq     (DobbinsLeeOrderTypeThreeInterior.orientDet { fst := p.fst, snd := Real.instNeg.neg p.snd }       { fst := q.fst, snd := Real.instNeg.neg q.snd } { fst := r.fst, snd := Real.instNeg.neg r.snd })     (Real.instNeg.neg (DobbinsLeeOrderTypeThreeInterior.orientDet p q r))",
+      "DobbinsLeeOrderTypeThreeInterior.alt_cycle1": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → ∀ (a b c : Fin n), Eq (chi b c a) (chi a b c)",
+      "DobbinsLeeOrderTypeThreeInterior.alt_cycle2": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → ∀ (a b c : Fin n), Eq (chi c a b) (chi a b c)",
+      "DobbinsLeeOrderTypeThreeInterior.alt_swap13": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     ∀ (a b c : Fin n), Eq (chi c b a) (Int.instNegInt.neg (chi a b c))",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": "∀ {n : Nat} (chi : Fin n → Fin n → Fin n → Int),   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi →       DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi →         DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP chi",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": "∀ {n : Nat} (chi : Fin n → Fin n → Fin n → Int),   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi →       DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi →         DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 chi",
+      "DobbinsLeeOrderTypeThreeInterior.hullExtreme_not_triangleInterior": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi →       DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi →         ∀ {p : Fin n},           DobbinsLeeOrderTypeThreeInterior.IsHullExtreme chi p →             Not (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior chi p)",
+      "DobbinsLeeOrderTypeThreeInterior.triangleInterior_not_covectorExtreme": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi →       DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP chi →         ∀ {p : Fin n},           DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior chi p →             Not (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme chi p)",
+      "DobbinsLeeOrderTypeThreeInterior.hull_covector_extreme": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     ∀ {q' p q : Fin n},       Ne q' p →         Ne p q →           Ne q' q →             (∀ (r : Fin n), Ne r p → Ne r q → Eq (chi p q r) 1) →               (∀ (r : Fin n), Ne r q' → Ne r p → Eq (chi q' p r) 1) →                 DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme chi p",
+      "DobbinsLeeOrderTypeThreeInterior.hull_all_plus_covector": "∀ {n : Nat} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.IsAlternating chi →     ∀ {q' p q : Fin n},       Ne q' p →         Ne p q →           Ne q' q →             (∀ (r : Fin n), Ne r p → Ne r q → Eq (chi p q r) 1) →               (∀ (r : Fin n), Ne r q' → Ne r p → Eq (chi q' p r) 1) →                 DobbinsLeeOrderTypeThreeInterior.IsCovector chi fun x => 1",
+      "DobbinsLeeOrderTypeThreeInterior.realizes_threeTermGP": "∀ {n : Nat} {P : Fin n → Prod Real Real} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.Realizes P chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi",
+      "DobbinsLeeOrderTypeThreeInterior.realizes_acyclic": "∀ {n : Nat} {P : Fin n → Prod Real Real} {chi : Fin n → Fin n → Fin n → Int},   DobbinsLeeOrderTypeThreeInterior.Realizes P chi →     DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_simple": "DobbinsLeeOrderTypeThreeInterior.IsSimple DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_threeTermGP": "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_acyclic": "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_hull_edge": "∀ (p : Fin 12),   instLTNat.lt p.val 9 →     And (Ne (DobbinsLeeOrderTypeThreeInterior.hullSucc9 p) p)       (∀ (r : Fin 12),         Ne r p →           Ne r (DobbinsLeeOrderTypeThreeInterior.hullSucc9 p) →             Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi p (DobbinsLeeOrderTypeThreeInterior.hullSucc9 p) r) 1)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_hull_pred_edge": "∀ (p : Fin 12),   instLTNat.lt p.val 9 →     And (Ne (DobbinsLeeOrderTypeThreeInterior.hullPred9 p) p)       (And (Ne (DobbinsLeeOrderTypeThreeInterior.hullPred9 p) (DobbinsLeeOrderTypeThreeInterior.hullSucc9 p))         (∀ (r : Fin 12),           Ne r (DobbinsLeeOrderTypeThreeInterior.hullPred9 p) →             Ne r p →               Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi (DobbinsLeeOrderTypeThreeInterior.hullPred9 p) p r) 1))",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_generalGP": "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_exchangeB2": "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_all_plus_covector": "DobbinsLeeOrderTypeThreeInterior.IsCovector DobbinsLeeOrderTypeThreeInterior.u0095Chi fun x => 1",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_interior_9": "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi 9",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_interior_10": "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi 10",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_interior_11": "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi 11",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": "And   (∀ (p : Fin 12),     And       (Iff (DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p)         (instLTNat.lt p.val 9))       (And         (Iff (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p)           (instLTNat.lt p.val 9))         (Iff (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi p)           (instLENat.le 9 p.val))))   (And     (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree       (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi))     (And       (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun p =>         Not (DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p))       (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun p =>         Not (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p))))",
+      "DobbinsLeeOrderTypeThreeInterior.absDetTriple_sort3": "∀ (P : Fin 12 → Prod Real Real) (a b c : Fin 12),   Eq (abs (DobbinsLeeOrderTypeThreeInterior.orientDet (P a) (P b) (P c)))     (DobbinsLeeOrderTypeThreeInterior.absDetTriple P (DobbinsLeeOrderTypeThreeInterior.sort3 a b c))",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": "Not (DobbinsLeeOrderTypeThreeInterior.IsRealizable DobbinsLeeOrderTypeThreeInterior.u0095Chi)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": "Not   (DobbinsLeeOrderTypeThreeInterior.IsRealizable     (DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInterior.u0095Chi))",
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": "Not   (∀ (n : Nat) (chi : Fin n → Fin n → Fin n → Int),     DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType chi →       DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior chi) →         (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun p =>             Not (DobbinsLeeOrderTypeThreeInterior.IsHullExtreme chi p)) →           (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun p =>               Not (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme chi p)) →             DobbinsLeeOrderTypeThreeInterior.IsRealizable chi)",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet_nearMiss_eq_cast": "∀ (a b c : Fin 12),   Eq     (DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a)       (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c))     (DobbinsLeeOrderTypeThreeInterior.orientDetInt (DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt a)         (DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt b)         (DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt c)).cast",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_alternating": "DobbinsLeeOrderTypeThreeInterior.IsAlternating DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_simple": "DobbinsLeeOrderTypeThreeInterior.IsSimple DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_all_plus_covector": "DobbinsLeeOrderTypeThreeInterior.IsCovector DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi fun x => 1",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": "And   (DobbinsLeeOrderTypeThreeInterior.Realizes DobbinsLeeOrderTypeThreeInterior.nearMissPoints     DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi)   (DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi)",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": "And   (∀ (a b c : Fin 12),     Eq (DobbinsLeeOrderTypeThreeInterior.sameTripleSet a b c 9 10 11) Bool.false →       And         (Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c) 1 →           Real.instLT.lt 0             (DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a)               (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c)))         (And           (Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c) (-1) →             Real.instLT.lt               (DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a)                 (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c))               0)           (Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c) 0 →             Eq               (DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a)                 (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c))               0)))   (And     (Eq       (DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 9)         (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 10) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 11))       6)     (Eq (DobbinsLeeOrderTypeThreeInterior.u0095Chi 9 10 11) (-1)))"
+    },
+    "trusted_definition_surface": [
+      "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsAlternating (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovector (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsRealizable (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsSimple (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.Realizes (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.absDetTriple (DobbinsLeeOrderTypeThreeInterior.Certificate)",
+      "DobbinsLeeOrderTypeThreeInterior.hullPred9 (DobbinsLeeOrderTypeThreeInterior.U0095Axioms)",
+      "DobbinsLeeOrderTypeThreeInterior.hullSucc9 (DobbinsLeeOrderTypeThreeInterior.U0095Axioms)",
+      "DobbinsLeeOrderTypeThreeInterior.hullSucc9._proof_1 (DobbinsLeeOrderTypeThreeInterior.U0095Axioms)",
+      "DobbinsLeeOrderTypeThreeInterior.hullSucc9.match_1 (DobbinsLeeOrderTypeThreeInterior.U0095Axioms)",
+      "DobbinsLeeOrderTypeThreeInterior.isolatingVec (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.nearMissPoints (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt.match_1 (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.negChi (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.orientDetInt (DobbinsLeeOrderTypeThreeInterior.NearMiss)",
+      "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.sameTripleSet (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.sort3 (DobbinsLeeOrderTypeThreeInterior.Certificate)",
+      "DobbinsLeeOrderTypeThreeInterior.sortedTriples12 (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi._proof_1 (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign.match_1 (DobbinsLeeOrderTypeThreeInterior.Defs)",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Str (DobbinsLeeOrderTypeThreeInterior.Defs)"
+    ],
+    "custom_definition_count": 36,
+    "spec_comparator_checked": 43,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "DobbinsLeeOrderTypeThreeInterior.Spec",
+    "statements": {
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns DobbinsLeeOrderTypeThreeInterior.u0095Chi = DobbinsLeeOrderTypeThreeInterior.u0095Str",
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": "∀ (x a b c d : ℝ × ℝ), DobbinsLeeOrderTypeThreeInterior.orientDet x a b * DobbinsLeeOrderTypeThreeInterior.orientDet x c d - DobbinsLeeOrderTypeThreeInterior.orientDet x a c * DobbinsLeeOrderTypeThreeInterior.orientDet x b d + DobbinsLeeOrderTypeThreeInterior.orientDet x a d * DobbinsLeeOrderTypeThreeInterior.orientDet x b c = 0",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": "∀ {n : ℕ} (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP chi",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": "∀ {n : ℕ} (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": "(∀ (p : Fin 12), (DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ ↑p < 9) ∧ (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ ↑p < 9) ∧ (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ 9 ≤ ↑p)) ∧ DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi) ∧ (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin 12) => ¬DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p) ∧ DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin 12) => ¬DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": "¬DobbinsLeeOrderTypeThreeInterior.IsRealizable DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": "¬DobbinsLeeOrderTypeThreeInterior.IsRealizable (DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInterior.u0095Chi)",
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": "¬∀ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType chi → DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior chi) → (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin n) => ¬DobbinsLeeOrderTypeThreeInterior.IsHullExtreme chi p) → (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin n) => ¬DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme chi p) → DobbinsLeeOrderTypeThreeInterior.IsRealizable chi",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": "DobbinsLeeOrderTypeThreeInterior.Realizes DobbinsLeeOrderTypeThreeInterior.nearMissPoints DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi ∧ DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": "(∀ (a b c : Fin 12), DobbinsLeeOrderTypeThreeInterior.sameTripleSet a b c 9 10 11 = false → (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = 1 → 0 < DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c)) ∧ (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = -1 → DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c) < 0) ∧ (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = 0 → DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c) = 0)) ∧ DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 9) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 10) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 11) = 6 ∧ DobbinsLeeOrderTypeThreeInterior.u0095Chi 9 10 11 = -1"
+    },
+    "statement_sha256": {
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": "5fe57552e72414f83c92ea310f3accded79764e85a03b066e4743574b03e2cf5",
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": "f165df1e0e44f240a0848ec246a1243e72a9d7ffa7c119d3d30f5c9eb7c378b8",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": "cd1935876c992f05ab4f4df946170088a492bea6999b27f3be2bd0e2667f4b7d",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": "408599f972918bdd51001ae657ae8d2c8cde8855ade6961681180a25f2aff01d",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": "80cca4a80a05298ed2092858544573bdea04223e6a2d0e35a128e3a810688080",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": "b892e9cddbb97e32374fd35f33d6549285698c917fa8e7f00bb419bc19a4061e",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": "dc0229f091749c1993c315663c78a2b3d92fc33a178c6e5d45d856eec0150716",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": "85f7610c69fe91884bc366615858e8d6cfb113a745c54e1a50e6275eb99604ba",
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": "464babe0b8c91e05a12acb91bb465bb15d99126bfedb62f2a01dd8e166308fa9",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": "3c42a1ffc13aa76b54640b72b064ed93410bdcc6fc8e414cb1205753856b3ea3",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": "ba04fc9e32ab5a0946018868b798a23bf6d6cf04db47e159e5341e4934a6de3c"
+    },
+    "binders": {
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": 0,
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": 5,
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": 11,
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": 12,
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": 0,
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": 0,
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": 0,
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": 0,
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": 0,
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": 0,
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": 0
+    },
+    "nonvacuity": {
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": "True",
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": "∃ (x : ℝ × ℝ) (a : ℝ × ℝ) (b : ℝ × ℝ) (c : ℝ × ℝ) (d : ℝ × ℝ), True",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": "∃ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ) (_ : DobbinsLeeOrderTypeThreeInterior.IsAlternating chi) (_ : DobbinsLeeOrderTypeThreeInterior.IsSimple chi) (_ : DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi) (x1 : Fin n) (x2 : Fin n) (x3 : Fin n) (x4 : Fin n) (y1 : Fin n) (y2 : Fin n), True",
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": "∃ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ) (_ : DobbinsLeeOrderTypeThreeInterior.IsAlternating chi) (_ : DobbinsLeeOrderTypeThreeInterior.IsSimple chi) (_ : DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi) (x1 : Fin n) (x2 : Fin n) (x3 : Fin n) (y1 : Fin n) (y2 : Fin n) (y3 : Fin n) (_ : chi x1 x2 x3 * chi y1 y2 y3 ≠ 0), True",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": "True",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": "True",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": "True",
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": "True",
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": "True",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": "True",
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": "True"
+    },
+    "witnesses": {
+      "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ],
+      "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable": [
+        "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+      ]
+    },
+    "surface": [
+      "DobbinsLeeOrderTypeThreeInterior.u0095Str",
+      "DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign",
+      "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns",
+      "DobbinsLeeOrderTypeThreeInterior.sortedTriples12",
+      "DobbinsLeeOrderTypeThreeInterior.orientDet",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP",
+      "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+      "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+      "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2",
+      "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovector",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovector.compose",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovector.cocircuit",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovector.zero",
+      "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits",
+      "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree",
+      "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior",
+      "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme",
+      "DobbinsLeeOrderTypeThreeInterior.isolatingVec",
+      "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme",
+      "DobbinsLeeOrderTypeThreeInterior.IsRealizable",
+      "DobbinsLeeOrderTypeThreeInterior.Realizes",
+      "DobbinsLeeOrderTypeThreeInterior.negChi",
+      "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "DobbinsLeeOrderTypeThreeInterior.sameTripleSet",
+      "DobbinsLeeOrderTypeThreeInterior.nearMissPoints",
+      "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsSimple DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.sortedTriples12"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_len",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.sortedTriples12.length = 220"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.constOneChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsAlternating DobbinsLeeOrderTypeThreeInteriorSanity.constOneChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+          "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous",
+        "statement": "∃ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ) (_ : DobbinsLeeOrderTypeThreeInterior.IsAlternating chi) (_ : DobbinsLeeOrderTypeThreeInterior.IsSimple chi) (_ : DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi) (_x1 : Fin n) (_x2 : Fin n) (_x3 : Fin n) (_x4 : Fin n) (_y1 : Fin n) (_y2 : Fin n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (x : Fin 2) => True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+          "DobbinsLeeOrderTypeThreeInterior.u0095Chi"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi 9 10 11 ≠ DobbinsLeeOrderTypeThreeInterior.u0095Chi 9 10 11"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInteriorSanity.triChi3 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsAlternating DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.nearMissPoints"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.nearMissPoints 0 = (4, 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInteriorSanity.triChi3 0"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.Realizes",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triPts3",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.Realizes DobbinsLeeOrderTypeThreeInteriorSanity.triPts3 DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.orientDet"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.orientDet (0, 0) (2, 1) (4, 0) ≠ 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsCovector",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsCovector DobbinsLeeOrderTypeThreeInteriorSanity.zeroChi3 fun (x : Fin 3) => 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.nearMissPoints"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.nearMissPoints 9 ≠ (0, 0)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.negChi",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInteriorSanity.triChi3 0 1 2 = -1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign 0 1 2 ≠ -1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt 9 = (8, 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.orientDet"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.orientDet (0, 0) (4, 0) (2, 1) = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.sameTripleSet"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.sameTripleSet 0 1 2 9 10 11 ≠ true"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.cyclicChi4"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits DobbinsLeeOrderTypeThreeInteriorSanity.cyclicChi4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (x : Fin 3) => True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095Chi"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095Chi 9 10 11 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.sameTripleSet"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.sameTripleSet 10 11 9 9 10 11 = true"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns",
+          "DobbinsLeeOrderTypeThreeInterior.u0095Str"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_neg",
+        "statement": "(DobbinsLeeOrderTypeThreeInterior.renderSortedSigns fun (x x_1 x_2 : Fin 12) => 0) ≠ DobbinsLeeOrderTypeThreeInterior.u0095Str"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095Chi"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095Chi 0 1 2 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095Str"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_ne_empty",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095Str ≠ \"\""
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi 9 10 11 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsCovector",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsCovector DobbinsLeeOrderTypeThreeInteriorSanity.triChi3 fun (x : Fin 3) => 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.sortedTriples12"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_ne_nil",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.sortedTriples12 ≠ []"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_pos",
+        "statement": "(DobbinsLeeOrderTypeThreeInterior.renderSortedSigns fun (x x_1 x_2 : Fin 12) => 1).length = 220"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsSimple DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign 9 10 11 = -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous",
+        "statement": "∃ (_x : ℝ × ℝ) (_a : ℝ × ℝ) (_b : ℝ × ℝ) (_c : ℝ × ℝ) (_d : ℝ × ℝ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsRealizable",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.constOneChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsRealizable DobbinsLeeOrderTypeThreeInteriorSanity.constOneChi3"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "trivial",
+        "constants": [],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous",
+        "statement": "(fun (x : Prop) => True) (DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095Chi)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsRealizable",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsRealizable DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.isolatingVec"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.isolatingVec 0 1 ≠ -1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+          "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous",
+        "statement": "∃ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ) (_ : DobbinsLeeOrderTypeThreeInterior.IsAlternating chi) (_ : DobbinsLeeOrderTypeThreeInterior.IsSimple chi) (_ : DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi) (x1 : Fin n) (x2 : Fin n) (x3 : Fin n) (y1 : Fin n) (y2 : Fin n) (y3 : Fin n) (_ : chi x1 x2 x3 * chi y1 y2 y3 ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInteriorSanity.innerChi4 3"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.isolatingVec"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_pos",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.isolatingVec 0 0 = -1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.negChi",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInteriorSanity.triChi3 0 1 2 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP DobbinsLeeOrderTypeThreeInteriorSanity.badGPChi5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.u0095Str"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_len",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.u0095Str.length = 220"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.Realizes",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triPts3",
+          "DobbinsLeeOrderTypeThreeInterior.negChi",
+          "DobbinsLeeOrderTypeThreeInteriorSanity.triChi3"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_neg",
+        "statement": "¬DobbinsLeeOrderTypeThreeInterior.Realizes DobbinsLeeOrderTypeThreeInteriorSanity.triPts3 (DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInteriorSanity.triChi3)"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt"
+        ],
+        "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_neg",
+        "statement": "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt 9 ≠ (0, 0)"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "5b3b26928c9ed4fd19182183bbfe8d6facccaec7e78c31c7cc7880a5cd814331"
+  },
+  "target": "DobbinsLeeOrderTypeThreeInterior",
+  "spec_file": "DobbinsLeeOrderTypeThreeInterior/Spec.lean",
+  "blind_spec_file": null,
+  "sanity_file": "DobbinsLeeOrderTypeThreeInterior/Sanity.lean",
+  "source_doc": "/Users/tyler/repos/mathdisc/.runs/fleet-top10/lab/pods/dobbins-lee-order-type-three-interior/theoretician/report.md",
+  "source_files": 9,
+  "sources_sha256": "af4f25589fef5843f74223e1092daf99490f19bf06830ef12e38781f7555173a",
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Spec.lean",
+    "theorems": [
+      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_alt",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_simple",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_threeTermGP",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_len",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_ne_empty",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_len",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_ne_nil",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_neg"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 30,
+    "negative_tests": 26,
+    "errors": []
+  },
+  "blind_spec": null
+}

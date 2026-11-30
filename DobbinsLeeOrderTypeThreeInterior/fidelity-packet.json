@@ -1,0 +1,234 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.HasExactlyThree",
+      "type": "{n : ℕ} → (Fin n → Prop) → Prop",
+      "value": "fun {n} P => ∃ i j k, i ≠ j ∧ j ≠ k ∧ i ≠ k ∧ ∀ (x : Fin n), P x ↔ x = i ∨ x = j ∨ x = k"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  ∀ (a b c d : Fin n),\n    a ≠ b →\n      a ≠ c →\n        a ≠ d →\n          b ≠ c →\n            b ≠ d →\n              c ≠ d →\n                have s1 := chi b c d;\n                have s2 := -chi a c d;\n                have s3 := chi a b d;\n                have s4 := -chi a b c;\n                ¬(0 < s1 ∧ 0 < s2 ∧ 0 < s3 ∧ 0 < s4) ∧ ¬(s1 < 0 ∧ s2 < 0 ∧ s3 < 0 ∧ s4 < 0)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsAlternating",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  (∀ (a b c : Fin n), a = b ∨ b = c ∨ a = c → chi a b c = 0) ∧\n    ∀ (a b c : Fin n), chi b a c = -chi a b c ∧ chi a c b = -chi a b c"
+    },
+    {
+      "constructors": [
+        {
+          "name": "DobbinsLeeOrderTypeThreeInterior.IsCovector.zero",
+          "type": "∀ {n : ℕ} {chi : Fin n → Fin n → Fin n → ℤ}, DobbinsLeeOrderTypeThreeInterior.IsCovector chi fun x => 0"
+        },
+        {
+          "name": "DobbinsLeeOrderTypeThreeInterior.IsCovector.cocircuit",
+          "type": "∀ {n : ℕ} {chi : Fin n → Fin n → Fin n → ℤ} (p q : Fin n),\n  p ≠ q → DobbinsLeeOrderTypeThreeInterior.IsCovector chi fun r => chi p q r"
+        },
+        {
+          "name": "DobbinsLeeOrderTypeThreeInterior.IsCovector.compose",
+          "type": "∀ {n : ℕ} {chi : Fin n → Fin n → Fin n → ℤ} {u v : Fin n → ℤ},\n  DobbinsLeeOrderTypeThreeInterior.IsCovector chi u →\n    DobbinsLeeOrderTypeThreeInterior.IsCovector chi v →\n      DobbinsLeeOrderTypeThreeInterior.IsCovector chi fun r => if u r ≠ 0 then u r else v r"
+        }
+      ],
+      "kind": "inductive",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsCovector",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → (Fin n → ℤ) → Prop"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Fin n → Prop",
+      "value": "fun {n} chi p => DobbinsLeeOrderTypeThreeInterior.IsCovector chi (DobbinsLeeOrderTypeThreeInterior.isolatingVec p)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsHullExtreme",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Fin n → Prop",
+      "value": "fun {n} chi p => ∃ q, q ≠ p ∧ ∀ (r : Fin n), r ≠ p → r ≠ q → chi p q r = 1"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsRealizable",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi => ∃ P, DobbinsLeeOrderTypeThreeInterior.Realizes P chi"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsSimple",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi => ∀ (a b c : Fin n), a ≠ b → b ≠ c → a ≠ c → chi a b c = 1 ∨ chi a b c = -1"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  DobbinsLeeOrderTypeThreeInterior.IsAlternating chi ∧\n    DobbinsLeeOrderTypeThreeInterior.IsSimple chi ∧\n      DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi ∧\n        DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP chi ∧\n          DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 chi ∧\n            DobbinsLeeOrderTypeThreeInterior.IsAcyclicCircuits chi ∧\n              DobbinsLeeOrderTypeThreeInterior.IsCovector chi fun x => 1"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Fin n → Prop",
+      "value": "fun {n} chi p =>\n  ∃ a b c,\n    a ≠ b ∧\n      b ≠ c ∧ a ≠ c ∧ a ≠ p ∧ b ≠ p ∧ c ≠ p ∧ chi a b p = chi a b c ∧ chi b c p = chi a b c ∧ chi c a p = chi a b c"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.Realizes",
+      "type": "{n : ℕ} → (Fin n → ℝ × ℝ) → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} P chi =>\n  ∀ (a b c : Fin n),\n    (chi a b c = 1 → 0 < DobbinsLeeOrderTypeThreeInterior.orientDet (P a) (P b) (P c)) ∧\n      (chi a b c = -1 → DobbinsLeeOrderTypeThreeInterior.orientDet (P a) (P b) (P c) < 0) ∧\n        (chi a b c = 0 → DobbinsLeeOrderTypeThreeInterior.orientDet (P a) (P b) (P c) = 0)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  ∀ (x1 x2 x3 y1 y2 y3 : Fin n),\n    chi x1 x2 x3 * chi y1 y2 y3 ≠ 0 →\n      chi y1 x2 x3 * chi x1 y2 y3 = chi x1 x2 x3 * chi y1 y2 y3 ∨\n        chi y2 x2 x3 * chi y1 x1 y3 = chi x1 x2 x3 * chi y1 y2 y3 ∨\n          chi y3 x2 x3 * chi y1 y2 x1 = chi x1 x2 x3 * chi y1 y2 y3"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  ∀ (x1 x2 x3 x4 y1 y2 : Fin n),\n    have t1 := chi x2 x3 x4 * chi x1 y1 y2;\n    have t2 := -(chi x1 x3 x4 * chi x2 y1 y2);\n    have t3 := chi x1 x2 x4 * chi x3 y1 y2;\n    have t4 := -(chi x1 x2 x3 * chi x4 y1 y2);\n    t1 = 0 ∧ t2 = 0 ∧ t3 = 0 ∧ t4 = 0 ∨ (0 < t1 ∨ 0 < t2 ∨ 0 < t3 ∨ 0 < t4) ∧ (t1 < 0 ∨ t2 < 0 ∨ t3 < 0 ∨ t4 < 0)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Prop",
+      "value": "fun {n} chi =>\n  ∀ (x a b c d : Fin n),\n    x ≠ a →\n      x ≠ b →\n        x ≠ c →\n          x ≠ d →\n            a ≠ b →\n              a ≠ c →\n                a ≠ d →\n                  b ≠ c →\n                    b ≠ d →\n                      c ≠ d →\n                        have t0 := chi x a b * chi x c d;\n                        have t1 := -(chi x a c * chi x b d);\n                        have t2 := chi x a d * chi x b c;\n                        ¬(0 < t0 ∧ 0 < t1 ∧ 0 < t2) ∧ ¬(t0 < 0 ∧ t1 < 0 ∧ t2 < 0)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.isolatingVec",
+      "type": "{n : ℕ} → Fin n → Fin n → ℤ",
+      "value": "fun {n} p r => if r = p then -1 else 1"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.nearMissPoints",
+      "type": "Fin 12 → ℝ × ℝ",
+      "value": "fun i =>\n  (↑(DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt i).1, ↑(DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt i).2)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt",
+      "type": "Fin 12 → ℤ × ℤ",
+      "value": "fun i =>\n  match ↑i with\n  | 0 => (4, 0)\n  | 1 => (7, 0)\n  | 2 => (10, 1)\n  | 3 => (11, 6)\n  | 4 => (11, 10)\n  | 5 => (2, 10)\n  | 6 => (1, 8)\n  | 7 => (0, 4)\n  | 8 => (1, 1)\n  | 9 => (8, 3)\n  | 10 => (5, 5)\n  | x => (2, 5)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.negChi",
+      "type": "{n : ℕ} → (Fin n → Fin n → Fin n → ℤ) → Fin n → Fin n → Fin n → ℤ",
+      "value": "fun {n} chi a b c => -chi a b c"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.orientDet",
+      "type": "ℝ × ℝ → ℝ × ℝ → ℝ × ℝ → ℝ",
+      "value": "fun p q r => (q.1 - p.1) * (r.2 - p.2) - (q.2 - p.2) * (r.1 - p.1)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns",
+      "type": "(Fin 12 → Fin 12 → Fin 12 → ℤ) → String",
+      "value": "fun chi =>\n  String.ofList\n    (List.map (fun t => if chi t.1 t.2.1 t.2.2 = 1 then '+' else if chi t.1 t.2.1 t.2.2 = -1 then '-' else '0')\n      DobbinsLeeOrderTypeThreeInterior.sortedTriples12)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.sameTripleSet",
+      "type": "{n : ℕ} → Fin n → Fin n → Fin n → Fin n → Fin n → Fin n → Bool",
+      "value": "fun {n} a b c p q r =>\n  a == p && b == q && c == r || a == q && b == r && c == p || a == r && b == p && c == q ||\n        a == q && b == p && c == r ||\n      a == p && b == r && c == q ||\n    a == r && b == q && c == p"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.sortedTriples12",
+      "type": "List (Fin 12 × Fin 12 × Fin 12)",
+      "value": "List.flatMap\n  (fun a =>\n    List.flatMap\n      (fun b => List.filterMap (fun c => if ↑a < ↑b ∧ ↑b < ↑c then some (a, b, c) else none) (List.finRange 12))\n      (List.finRange 12))\n  (List.finRange 12)"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "type": "Fin 12 → Fin 12 → Fin 12 → ℤ",
+      "value": "fun a b c =>\n  if ↑a < ↑b then\n    if ↑b < ↑c then DobbinsLeeOrderTypeThreeInterior.u0095SortedSign a b c\n    else\n      if ↑a < ↑c then if ↑c < ↑b then -DobbinsLeeOrderTypeThreeInterior.u0095SortedSign a c b else 0\n      else if ↑c < ↑a then DobbinsLeeOrderTypeThreeInterior.u0095SortedSign c a b else 0\n  else\n    if ↑b < ↑a then\n      if ↑a < ↑c then -DobbinsLeeOrderTypeThreeInterior.u0095SortedSign b a c\n      else\n        if ↑b < ↑c then if ↑c < ↑a then DobbinsLeeOrderTypeThreeInterior.u0095SortedSign b c a else 0\n        else if ↑c < ↑b then -DobbinsLeeOrderTypeThreeInterior.u0095SortedSign c b a else 0\n    else 0"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "type": "Fin 12 → Fin 12 → Fin 12 → ℤ",
+      "value": "fun a b c =>\n  if DobbinsLeeOrderTypeThreeInterior.sameTripleSet a b c 9 10 11 = true then\n    -DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c\n  else DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095SortedSign",
+      "type": "Fin 12 → Fin 12 → Fin 12 → ℤ",
+      "value": "fun a b c =>\n  match ↑a, ↑b, ↑c with\n  | 0, 3, 9 => -1\n  | 0, 4, 9 => -1\n  | 0, 5, 9 => -1\n  | 0, 5, 10 => -1\n  | 0, 6, 9 => -1\n  | 0, 6, 10 => -1\n  | 0, 7, 9 => -1\n  | 0, 7, 10 => -1\n  | 0, 7, 11 => -1\n  | 0, 8, 9 => -1\n  | 0, 8, 10 => -1\n  | 0, 8, 11 => -1\n  | 1, 5, 9 => -1\n  | 1, 5, 10 => -1\n  | 1, 6, 9 => -1\n  | 1, 6, 10 => -1\n  | 1, 7, 9 => -1\n  | 1, 7, 10 => -1\n  | 1, 7, 11 => -1\n  | 1, 8, 9 => -1\n  | 1, 8, 10 => -1\n  | 1, 8, 11 => -1\n  | 2, 6, 9 => -1\n  | 2, 6, 10 => -1\n  | 2, 7, 9 => -1\n  | 2, 7, 10 => -1\n  | 2, 7, 11 => -1\n  | 2, 8, 9 => -1\n  | 2, 8, 10 => -1\n  | 2, 8, 11 => -1\n  | 3, 7, 10 => -1\n  | 3, 7, 11 => -1\n  | 3, 8, 10 => -1\n  | 3, 8, 11 => -1\n  | 3, 9, 10 => -1\n  | 3, 9, 11 => -1\n  | 3, 10, 11 => -1\n  | 4, 8, 10 => -1\n  | 4, 8, 11 => -1\n  | 4, 9, 10 => -1\n  | 4, 9, 11 => -1\n  | 4, 10, 11 => -1\n  | 5, 9, 10 => -1\n  | 5, 9, 11 => -1\n  | 5, 10, 11 => -1\n  | 6, 9, 10 => -1\n  | 6, 9, 11 => -1\n  | 6, 10, 11 => -1\n  | 9, 10, 11 => -1\n  | x, x_1, x_2 => 1"
+    },
+    {
+      "kind": "def",
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095Str",
+      "type": "String",
+      "value": "\"++++++++++++++++++++++++-++++++-+++++--+++--++------++++++++++++++++++++++++++++++--+++--++------++++++++++++++++++++++++++--++------+++++++++++++++++++++++--+-----++++++++++++++++-----++++++++++++---+++++++---+++++++++-\""
+    }
+  ],
+  "footguns": [],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "DobbinsLeeOrderTypeThreeInterior.Spec",
+  "theorems": [
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false",
+      "statement": "¬∀ (n : ℕ) (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType chi → DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior chi) → (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin n) => ¬DobbinsLeeOrderTypeThreeInterior.IsHullExtreme chi p) → (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin n) => ¬DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme chi p) → DobbinsLeeOrderTypeThreeInterior.IsRealizable chi",
+      "statement_sha256": "464babe0b8c91e05a12acb91bb465bb15d99126bfedb62f2a01dd8e166308fa9"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det",
+      "statement": "∀ (x a b c d : ℝ × ℝ), DobbinsLeeOrderTypeThreeInterior.orientDet x a b * DobbinsLeeOrderTypeThreeInterior.orientDet x c d - DobbinsLeeOrderTypeThreeInterior.orientDet x a c * DobbinsLeeOrderTypeThreeInterior.orientDet x b d + DobbinsLeeOrderTypeThreeInterior.orientDet x a d * DobbinsLeeOrderTypeThreeInterior.orientDet x b c = 0",
+      "statement_sha256": "f165df1e0e44f240a0848ec246a1243e72a9d7ffa7c119d3d30f5c9eb7c378b8"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11",
+      "statement": "(∀ (a b c : Fin 12), DobbinsLeeOrderTypeThreeInterior.sameTripleSet a b c 9 10 11 = false → (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = 1 → 0 < DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c)) ∧ (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = -1 → DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c) < 0) ∧ (DobbinsLeeOrderTypeThreeInterior.u0095Chi a b c = 0 → DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints a) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints b) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints c) = 0)) ∧ DobbinsLeeOrderTypeThreeInterior.orientDet (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 9) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 10) (DobbinsLeeOrderTypeThreeInterior.nearMissPoints 11) = 6 ∧ DobbinsLeeOrderTypeThreeInterior.u0095Chi 9 10 11 = -1",
+      "statement_sha256": "ba04fc9e32ab5a0946018868b798a23bf6d6cf04db47e159e5341e4934a6de3c"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour",
+      "statement": "DobbinsLeeOrderTypeThreeInterior.Realizes DobbinsLeeOrderTypeThreeInterior.nearMissPoints DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi ∧ DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "statement_sha256": "3c42a1ffc13aa76b54640b72b064ed93410bdcc6fc8e414cb1205753856b3ea3"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2",
+      "statement": "∀ {n : ℕ} (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 chi",
+      "statement_sha256": "408599f972918bdd51001ae657ae8d2c8cde8855ade6961681180a25f2aff01d"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP",
+      "statement": "∀ {n : ℕ} (chi : Fin n → Fin n → Fin n → ℤ), DobbinsLeeOrderTypeThreeInterior.IsAlternating chi → DobbinsLeeOrderTypeThreeInterior.IsSimple chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesThreeTermGP chi → DobbinsLeeOrderTypeThreeInterior.SatisfiesGeneralGP chi",
+      "statement_sha256": "cd1935876c992f05ab4f4df946170088a492bea6999b27f3be2bd0e2667f4b7d"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str",
+      "statement": "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns DobbinsLeeOrderTypeThreeInterior.u0095Chi = DobbinsLeeOrderTypeThreeInterior.u0095Str",
+      "statement_sha256": "5fe57552e72414f83c92ea310f3accded79764e85a03b066e4743574b03e2cf5"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior",
+      "statement": "(∀ (p : Fin 12), (DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ ↑p < 9) ∧ (DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ ↑p < 9) ∧ (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi p ↔ 9 ≤ ↑p)) ∧ DobbinsLeeOrderTypeThreeInterior.HasExactlyThree (DobbinsLeeOrderTypeThreeInterior.IsTriangleInterior DobbinsLeeOrderTypeThreeInterior.u0095Chi) ∧ (DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin 12) => ¬DobbinsLeeOrderTypeThreeInterior.IsHullExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p) ∧ DobbinsLeeOrderTypeThreeInterior.HasExactlyThree fun (p : Fin 12) => ¬DobbinsLeeOrderTypeThreeInterior.IsCovectorExtreme DobbinsLeeOrderTypeThreeInterior.u0095Chi p",
+      "statement_sha256": "b892e9cddbb97e32374fd35f33d6549285698c917fa8e7f00bb419bc19a4061e"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type",
+      "statement": "DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "statement_sha256": "80cca4a80a05298ed2092858544573bdea04223e6a2d0e35a128e3a810688080"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable",
+      "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsRealizable (DobbinsLeeOrderTypeThreeInterior.negChi DobbinsLeeOrderTypeThreeInterior.u0095Chi)",
+      "statement_sha256": "85f7610c69fe91884bc366615858e8d6cfb113a745c54e1a50e6275eb99604ba"
+    },
+    {
+      "name": "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable",
+      "statement": "¬DobbinsLeeOrderTypeThreeInterior.IsRealizable DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "statement_sha256": "dc0229f091749c1993c315663c78a2b3d92fc33a178c6e5d45d856eec0150716"
+    }
+  ]
+}

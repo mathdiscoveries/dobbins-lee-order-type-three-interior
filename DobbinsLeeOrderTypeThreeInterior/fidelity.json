@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "sources_sha256": "af4f25589fef5843f74223e1092daf99490f19bf06830ef12e38781f7555173a",
+  "spec_author": {
+    "model": "gemini-4-neon-xhigh",
+    "family": "google"
+  },
+  "auditors": [
+    {
+      "seat": "lean-auditor-blind",
+      "model": "gpt-6.2-astra",
+      "family": "openai",
+      "verdict": "PASS",
+      "blocking_reds": 0
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.isolatingVec",
+      "justification": "The branch at r = p returns the unary negation of 1 at type Int. The other branch returns (1 : Int). The Fin arguments are compared for equality. Neither branch subtracts natural numbers."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095Chi",
+      "justification": "The three odd-permutation branches apply unary negation to u0095SortedSign, whose result is Int. The .val expressions occur only in strict order comparisons. There is no binary subtraction."
+    },
+    {
+      "kind": "nat_truncating_sub",
+      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
+      "justification": "When sameTripleSet is true the expression negates the Int returned by u0095Chi. The false branch returns that same integer without a sign flip. The label numerals select a triple and never occur in a subtraction."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "C0",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "Restricting the alternating sign function u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the exact 220-character sign string u0095_16551 character-for-character.",
+      "lean_statement_sha256": "5fe57552e72414f83c92ea310f3accded79764e85a03b066e4743574b03e2cf5",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "LemmaA",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "For every five points x, a, b, c, d in R^2, the orientation determinants satisfy the exact algebraic identity orientDet x a b * orientDet x c d - orientDet x a c * orientDet x b d + orientDet x a d * orientDet x b c = 0.",
+      "lean_statement_sha256": "f165df1e0e44f240a0848ec246a1243e72a9d7ffa7c119d3d30f5c9eb7c378b8",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous"
+    },
+    {
+      "claim_id": "LemmaB",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "For every n and every alternating simple sign function chi on Fin n, if chi satisfies the three-term Grassmann-Plucker condition on all five-tuples of distinct elements, then chi satisfies the general four-term Grassmann-Plucker condition on all six-tuples in Fin n.",
+      "lean_statement_sha256": "cd1935876c992f05ab4f4df946170088a492bea6999b27f3be2bd0e2667f4b7d",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous"
+    },
+    {
+      "claim_id": "LemmaC",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "For every n and every alternating simple sign function chi on Fin n, if chi satisfies the three-term Grassmann-Plucker condition on all five-tuples of distinct elements, then chi satisfies the full rank-3 chirotope exchange axiom B2 on all ordered pairs of triples in Fin n.",
+      "lean_statement_sha256": "408599f972918bdd51001ae657ae8d2c8cde8855ade6961681180a25f2aff01d",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous"
+    },
+    {
+      "claim_id": "Thm1_S1a",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "The 12-point sign assignment u0095Chi is a simple abstract order type on Fin 12: it is alternating, nonzero on all triples of distinct elements, satisfies the three-term Grassmann-Plucker condition, the general four-term Grassmann-Plucker condition, the full rank-3 chirotope exchange axiom B2, and circuit acyclicity on all 4-subsets, and has the all-plus sign vector as a covector.",
+      "lean_statement_sha256": "80cca4a80a05298ed2092858544573bdea04223e6a2d0e35a128e3a810688080",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Thm2_S1b",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "In u0095Chi, all three combinatorial definitions of extreme and interior points agree on every element p of Fin 12: p is hull-extreme if and only if p < 9, p is covector-extreme if and only if p < 9, and p is triangle-interior if and only if p >= 9; consequently u0095Chi has exactly 9 extreme points (0 through 8) and exactly 3 interior points (9, 10, and 11).",
+      "lean_statement_sha256": "b892e9cddbb97e32374fd35f33d6549285698c917fa8e7f00bb419bc19a4061e",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Thm3_S2",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "The simple abstract order type u0095Chi is not realizable by any configuration of 12 points in R^2.",
+      "lean_statement_sha256": "dc0229f091749c1993c315663c78a2b3d92fc33a178c6e5d45d856eec0150716",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Cor3a_Mirror",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "The negated mirror-image sign assignment negChi u0095Chi is also not realizable by any configuration of 12 points in R^2.",
+      "lean_statement_sha256": "85f7610c69fe91884bc366615858e8d6cfb113a745c54e1a50e6275eb99604ba",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Thm4_S3",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "It is false that every simple abstract order type on Fin n with exactly 3 interior points (under each of the three equivalent definitions: triangle containment, absence of a hull edge, and absence of an isolating covector) is realizable in R^2.",
+      "lean_statement_sha256": "464babe0b8c91e05a12acb91bb465bb15d99126bfedb62f2a01dd8e166308fa9",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Thm5_Control1",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "The explicit 12 integer points (4,0), (7,0), (10,1), (11,6), (11,10), (2,10), (1,8), (0,4), (1,1), (8,3), (5,5), (2,5) realize the one-sign-flipped neighbour u0095NeighbourChi (obtained from u0095Chi by negating only the triple (9,10,11) and its permutations) exactly on all triples, and u0095NeighbourChi is itself a valid simple abstract order type.",
+      "lean_statement_sha256": "3c42a1ffc13aa76b54640b72b064ed93410bdcc6fc8e414cb1205753856b3ea3",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    },
+    {
+      "claim_id": "Thm6_Control2",
+      "lean_theorem": "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "informal_statement": "The explicit 12 integer points nearMissPoints agree in orientation sign with u0095Chi on every triple other than permutations of (9,10,11), while on (9,10,11) the orientation determinant equals +6 whereas u0095Chi assigns -1.",
+      "lean_statement_sha256": "ba04fc9e32ab5a0946018868b798a23bf6d6cf04db47e159e5341e4934a6de3c",
+      "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous"
+    }
+  ],
+  "blocking_findings": []
+}

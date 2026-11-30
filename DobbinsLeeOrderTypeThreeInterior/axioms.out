@@ -1,0 +1,66 @@
+'DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.affine_circuit_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.orientDet_swap12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.orientDet_swap23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.orientDet_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.alt_self_12' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.alt_self_23' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.alt_self_13' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.alt_swap12' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.alt_swap23' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.alt_cycle1' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.alt_cycle2' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.alt_swap13' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.alt_simple_range' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.hullExtreme_not_triangleInterior' depends on axioms: [propext, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.triangleInterior_not_covectorExtreme' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.hull_covector_extreme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.hull_all_plus_covector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.realizes_threeTermGP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.realizes_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.u0095SortedSign_pm1' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.u0095_alternating' does not depend on any axioms
+'DobbinsLeeOrderTypeThreeInterior.u0095_simple' depends on axioms: [propext, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_threeTermGP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_hull_edge' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.u0095_hull_pred_edge' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.u0095_generalGP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_exchangeB2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_all_plus_covector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_interior_9' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.u0095_interior_10' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.u0095_interior_11' depends on axioms: [propext]
+'DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.absDetTriple_sort3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.orientDet_nearMiss_eq_cast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_all_plus_covector' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

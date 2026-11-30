@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
+title: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+version: "0.1.0"
+date-released: "2026-11-26"
+license: "Apache-2.0"
+repository-code: "https://github.com/mathdiscoveries/dobbins-lee-order-type-three-interior"
+url: "https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
+abstract: "Lean 4 + Mathlib formalization answering Dobbins-Lee Question 4.5 in the negative via a 12-point 3-interior-point simple abstract order type and a 31-inequality biquadratic final polynomial certificate (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean; zero sorry, zero native_decide, standard axioms only). The credited author built and directed the AI research agents that generated and checked this formalization. No human mathematician has yet refereed the proof. Archive and companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
