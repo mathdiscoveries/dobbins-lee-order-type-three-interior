@@ -26,6 +26,15 @@ lake env lean DobbinsLeeOrderTypeThreeInterior/Verify.lean
 lake comparator --inadvisably-no-sandbox --config comparator.json
 ```
 
+## Prior Work and Antecedents
+
+- **Jürgen Richter-Gebert and Günter M. Ziegler**, *"Oriented matroids"* (`https://portal.fis.tum.de/en/publications/oriented-matroids/`) — Chapter 6 (Section 6.2.3) read in full via the editor-hosted PDF. Standard reference for chirotope sign axioms, planar orientation determinants, Grassmann-Pluecker relations, and realizability; Lemmas grassmann_plucker_det, threeTermGP_implies_generalGP...
+- **Jürgen Bokowski and Jürgen Richter**, *"On the finding of final polynomials"* (`https://doi.org/10.1016/S0195-6698(13)80052-2`) — Full text of the author manuscript read. Definition 2.2 and Lemma 2.1 give the balanced-product criterion showing non-realizability whenever paired biquadratic inequalities have equal bracket multisets across both sides. Theorem u0095_not_realizable adapts...
+- **Komei Fukuda, Hiroyuki Miyata, and Sonoko Moriyama**, *"Complete enumeration of small realizable oriented matroids"* (`https://arxiv.org/abs/1204.0645`) — Extended author version arXiv:1204.0645v2 and 2010 CCCG proceedings paper read in full (journal edition unread [to check]). Adapts Definition 2.1(c)'s sign-implication exchange formulation (converted to the uniform equality axiom SatisfiesExchangeB2 in...
+- **Michael Gene Dobbins and Seunghun Lee**, *"Inscribable order types"* (`https://arxiv.org/abs/2206.01253`) — Poses Question 4.5 (arXiv v2 read in full; journal version in Discrete Comput. Geom. 72 (2024) unread [to check]). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Scheucher announced a 12-point non-realizable...
+- **Komei Fukuda, Sonoko Moriyama, and Hiroki Nakayama**, *"Every non-Euclidean oriented matroid admits a biquadratic final polynomial"* (`https://arxiv.org/abs/math/0510500`) — Existence and historical background on biquadratic final polynomials; the specific balanced-product criterion adapted in u0095_not_realizable is from Bokowski and Richter (1990) applied to the companion paper's 31 certificate rows.
+- **Günter Rote**, *"NumPSLA: an experimental research tool for pseudoline arrangements and order types"* (`https://arxiv.org/abs/2503.02336`) — Background enumeration of abstract order types by number of points and convex-hull size (1,683,531 types on 12 points with 9 extreme points); uniqueness and minimality are not claimed in this package.
+
 ## Provenance and Review Status
 
 Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review are performed through the Palomar submission pipeline.
