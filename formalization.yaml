@@ -23,7 +23,7 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24692257"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
+    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
   - title: "Oriented matroids"
     authors:
       - "Jürgen Richter-Gebert"
@@ -98,15 +98,15 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI research agents built and directed by Tyler B. Hughes"
-      tool_setup: "AI research agents built and directed by Tyler B. Hughes using Lean 4.35.0 and Mathlib v4.35.0."
+      framework: "AI systems built and directed by Tyler B. Hughes"
+      tool_setup: "AI systems built and directed by Tyler B. Hughes using Lean 4.35.0 and Mathlib v4.35.0."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
       prompting_notes: "Statement-first Lean 4 formalization with cross-model blind back-translation and fidelity audit."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI research agents built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
 
 fidelity:
   divergences: "None. All 11 compared statements match the companion paper at exact fidelity (verified by cross-model blind back-translation and audit)."
@@ -142,3 +142,5 @@ alignment:
       informal: "The explicit 12 integer points nearMissPoints realize the 1-sign-flipped neighbour u0095NeighbourChi, which is itself a valid simple abstract order type (Proposition 10)."
     - name: "nearMiss_agrees_except_9_10_11"
       informal: "nearMissPoints agrees in orientation with u0095Chi on 219 of 220 sorted triples, disagreeing exclusively on (9, 10, 11) where the orientation determinant is +6 vs sign -1 (Proposition 11)."
+
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Jürgen Richter-Gebert, Jürgen Bokowski, Komei Fukuda, and Michael Gene Dobbins and cited authors in sources."
