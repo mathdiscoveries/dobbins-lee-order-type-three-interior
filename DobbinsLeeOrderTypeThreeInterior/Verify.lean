@@ -10,14 +10,15 @@ public import DobbinsLeeOrderTypeThreeInterior
 /-!
 # Axiom Verification Audit for `DobbinsLeeOrderTypeThreeInterior`
 
-Prints the Lean 4 kernel axioms used by every public `theorem` and `lemma` declaration
-across all implementation modules of `DobbinsLeeOrderTypeThreeInterior` (100% coverage:
-48 of 48 declarations). A clean audit must show ONLY Lean's standard axioms
+Prints the Lean 4 kernel axioms used by each explicitly listed public `theorem` and `lemma`
+declaration across the implementation modules of `DobbinsLeeOrderTypeThreeInterior`
+(48 explicitly listed public theorems and lemmas; excluding compiler-generated auxiliary
+theorems such as `*.eq_1` and the calibration suite in `Sanity.lean`). A clean audit must show ONLY Lean's standard axioms
 (`propext`, `Classical.choice`, `Quot.sound`) — NEVER `sorryAx`, `Lean.ofReduceBool`,
 `Lean.trustCompiler`, or any custom axiom.
 -/
 
--- ChirotopeTheory.lean (22 public declarations)
+-- ChirotopeTheory.lean (22 public theorems and lemmas)
 #print axioms DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det
 #print axioms DobbinsLeeOrderTypeThreeInterior.affine_circuit_det
 #print axioms DobbinsLeeOrderTypeThreeInterior.orientDet_swap12
@@ -41,7 +42,7 @@ across all implementation modules of `DobbinsLeeOrderTypeThreeInterior` (100% co
 #print axioms DobbinsLeeOrderTypeThreeInterior.realizes_threeTermGP
 #print axioms DobbinsLeeOrderTypeThreeInterior.realizes_acyclic
 
--- U0095Axioms.lean (16 public declarations)
+-- U0095Axioms.lean (16 public theorems and lemmas)
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095SortedSign_pm1
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095_alternating
@@ -59,13 +60,13 @@ across all implementation modules of `DobbinsLeeOrderTypeThreeInterior` (100% co
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095_interior_11
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior
 
--- Certificate.lean (4 public declarations)
+-- Certificate.lean (4 public theorems and lemmas)
 #print axioms DobbinsLeeOrderTypeThreeInterior.absDetTriple_sort3
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable
 #print axioms DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false
 
--- NearMiss.lean (6 public declarations)
+-- NearMiss.lean (6 public theorems and lemmas)
 #print axioms DobbinsLeeOrderTypeThreeInterior.orientDet_nearMiss_eq_cast
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_alternating
 #print axioms DobbinsLeeOrderTypeThreeInterior.u0095Neighbour_simple

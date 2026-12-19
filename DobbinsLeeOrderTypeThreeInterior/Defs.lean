@@ -10,7 +10,7 @@ public import Mathlib.Basic.Real.Basic
 /-!
 # Core Definitions for `DobbinsLeeOrderTypeThreeInterior`
 
-Definitions identical to `DobbinsLeeOrderTypeThreeInterior.Spec` (same kernel `Expr`s).
+Definitions identical to `Challenge.lean` (same kernel `Expr`s).
 -/
 
 @[expose] public section
@@ -219,7 +219,7 @@ def sameTripleSet {n : ℕ} (a b c p q r : Fin n) : Bool :=
 def u0095NeighbourChi (a b c : Fin 12) : Int :=
   if sameTripleSet a b c 9 10 11 then -u0095Chi a b c else u0095Chi a b c
 
-/-- Explicit 12 integer near-miss coordinates (INSCR-A Section 4). -/
+/-- Explicit 12 integer near-miss coordinates realizing 219 of 220 sorted triples of `u0095_16551`. -/
 def nearMissPointsInt (i : Fin 12) : Int × Int :=
   match i.val with
   | 0 => (4, 0)

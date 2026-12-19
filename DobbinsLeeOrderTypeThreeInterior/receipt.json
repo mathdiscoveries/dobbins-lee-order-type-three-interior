@@ -1,45 +1,9 @@
 {
   "status": "PASS",
-  "mode": "full_kernel_build",
   "verify_file": "DobbinsLeeOrderTypeThreeInterior/Verify.lean",
-  "declarations_verified": 48,
-  "axioms_stdout_sha256": "2d3f666a195bdcc34afd4656339d96bbd82a9a6711850f6dfdd449c52ab59344",
+  "print_axioms_statements": 48,
   "kernel_bound": true,
-  "spec_footguns": [
-    {
-      "file": "Spec.lean",
-      "line": 142,
-      "kind": "nat_truncating_sub",
-      "declaration": "DobbinsLeeOrderTypeThreeInterior.isolatingVec",
-      "snippet": "fun r => if r = p then -1 else 1",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 209,
-      "kind": "nat_truncating_sub",
-      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095Chi",
-      "snippet": "if c.val < b.val then -u0095SortedSign a c b else 0",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    },
-    {
-      "file": "Spec.lean",
-      "line": 228,
-      "kind": "nat_truncating_sub",
-      "declaration": "DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi",
-      "snippet": "if sameTripleSet a b c 9 10 11 then -u0095Chi a b c else u0095Chi a b c",
-      "details": [],
-      "sources": [
-        "static"
-      ]
-    }
-  ],
+  "spec_footguns": [],
   "fidelity": {
     "ok": true,
     "file": "fidelity.json",
@@ -48,17 +12,699 @@
     "kernel_bound": true,
     "total_claims": 11,
     "exact_lean_claims": 11,
+    "lean_coverage_pct": 100.0,
     "counts_by_fidelity": {
       "exact": 11,
       "weaker": 0,
       "different": 0,
       "unformalized": 0
     },
-    "g11_summary": "11 of 11 claims exact in Lean",
-    "auditors_count": 1,
     "errors": []
   },
-  "fidelity_evidence_sha256": "0b25b7b6c0fa1df976e516929185ff80b032703795275fbbc66a8158ecf622dc",
+  "target": "DobbinsLeeOrderTypeThreeInterior",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "DobbinsLeeOrderTypeThreeInterior/Sanity.lean",
+  "source_doc": "sources/statements.md",
+  "source_files": 8,
+  "sources_sha256": "9be2ce2e71c4bfbf4d5450e9fb6511088aae707896c82cfda48a1164d9e575fb",
+  "per_file_sha256": {
+    "DobbinsLeeOrderTypeThreeInterior.lean": "5061dff8c09e2afd9510e01d0d22fead5f952f64c7b118498a91997d492446eb",
+    "DobbinsLeeOrderTypeThreeInterior/Certificate.lean": "244616e9f3f55cd109197ecd7fffc6c77e295a546396b15eb385fc29d67e2d5f",
+    "DobbinsLeeOrderTypeThreeInterior/ChirotopeTheory.lean": "e6557270d1ac291af8c6526a500016720a07f32192c515c72cde1c9e30838e70",
+    "DobbinsLeeOrderTypeThreeInterior/Defs.lean": "ec950d4ba6b91392ac48c31dd2b8809461c92793ecc6f1153783d26825368857",
+    "DobbinsLeeOrderTypeThreeInterior/NearMiss.lean": "827d421a44e655e7496d4a5c06d223655530786eb46985096106129dc1bf8a03",
+    "DobbinsLeeOrderTypeThreeInterior/Sanity.lean": "83666e9a902b57fc23b3896a3307d3d7282d86f1cf53a61798cf4233711e73fc",
+    "DobbinsLeeOrderTypeThreeInterior/U0095Axioms.lean": "0453d4e28689813ec6348318a4d87d503b7d02a4d603bc35a85c8e5fb5f938bc",
+    "DobbinsLeeOrderTypeThreeInterior/Verify.lean": "d60aaeaaf61707991afe9e1f0914c6689fc5a84a8a7c39892a70825554e238de"
+  },
+  "inputs_sha256": {
+    "DobbinsLeeOrderTypeThreeInterior/Verify.lean": "d60aaeaaf61707991afe9e1f0914c6689fc5a84a8a7c39892a70825554e238de",
+    "DobbinsLeeOrderTypeThreeInterior.lean": "5061dff8c09e2afd9510e01d0d22fead5f952f64c7b118498a91997d492446eb",
+    "DobbinsLeeOrderTypeThreeInterior/Certificate.lean": "244616e9f3f55cd109197ecd7fffc6c77e295a546396b15eb385fc29d67e2d5f",
+    "DobbinsLeeOrderTypeThreeInterior/ChirotopeTheory.lean": "e6557270d1ac291af8c6526a500016720a07f32192c515c72cde1c9e30838e70",
+    "DobbinsLeeOrderTypeThreeInterior/Defs.lean": "ec950d4ba6b91392ac48c31dd2b8809461c92793ecc6f1153783d26825368857",
+    "DobbinsLeeOrderTypeThreeInterior/NearMiss.lean": "827d421a44e655e7496d4a5c06d223655530786eb46985096106129dc1bf8a03",
+    "DobbinsLeeOrderTypeThreeInterior/U0095Axioms.lean": "0453d4e28689813ec6348318a4d87d503b7d02a4d603bc35a85c8e5fb5f938bc",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6b9febd4f52caca1de52704ac5ef0be569624b6ef255e6f5440c06b34da21bd6"
+  },
+  "per_file_code_signatures": {
+    "DobbinsLeeOrderTypeThreeInterior.lean": {
+      "code_sha256": "7a92eda5e0cf7fec2be885c7783393d73b859df3846c7bac8bd4c85f7c7b0da2",
+      "code_lines": 6,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/Certificate.lean": {
+      "code_sha256": "14ed2d4d6ac8acb0d455fd524511231127d9f50ce1c6c0ca3d76aaf16efb6d66",
+      "code_lines": 275,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          21,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          46,
+          false,
+          "mod_doc"
+        ],
+        [
+          46,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          60,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          106,
+          false,
+          "decl_doc"
+        ],
+        [
+          110,
+          false,
+          "mod_doc"
+        ],
+        [
+          241,
+          false,
+          "decl_doc"
+        ],
+        [
+          252,
+          false,
+          "decl_doc"
+        ],
+        [
+          263,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/ChirotopeTheory.lean": {
+      "code_sha256": "0db894fed6e43f6e3fbc4b0b5a4b27205d1fbc435a6ab38d87ca9c150f24a50f",
+      "code_lines": 975,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          123,
+          false,
+          "mod_doc"
+        ],
+        [
+          123,
+          false,
+          "decl_doc"
+        ],
+        [
+          221,
+          false,
+          "decl_doc"
+        ],
+        [
+          353,
+          false,
+          "decl_doc"
+        ],
+        [
+          588,
+          false,
+          "decl_doc"
+        ],
+        [
+          731,
+          false,
+          "decl_doc"
+        ],
+        [
+          764,
+          false,
+          "mod_doc"
+        ],
+        [
+          764,
+          false,
+          "decl_doc"
+        ],
+        [
+          803,
+          false,
+          "decl_doc"
+        ],
+        [
+          858,
+          false,
+          "decl_doc"
+        ],
+        [
+          891,
+          false,
+          "decl_doc"
+        ],
+        [
+          921,
+          false,
+          "mod_doc"
+        ],
+        [
+          921,
+          false,
+          "decl_doc"
+        ],
+        [
+          953,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/Defs.lean": {
+      "code_sha256": "1d74feb04b880207b9ca9cb7052f8fc3e7540341daa1e388eb2d550e446f4f60",
+      "code_lines": 150,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          56,
+          false,
+          "decl_doc"
+        ],
+        [
+          64,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          72,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "mod_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          78,
+          false,
+          "decl_doc"
+        ],
+        [
+          83,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          114,
+          false,
+          "decl_doc"
+        ],
+        [
+          128,
+          false,
+          "decl_doc"
+        ],
+        [
+          131,
+          false,
+          "decl_doc"
+        ],
+        [
+          133,
+          false,
+          "decl_doc"
+        ],
+        [
+          147,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/NearMiss.lean": {
+      "code_sha256": "7e365d3c560b1d379e0838f5e495636b46d00742242b71e9bba0701ee95fd478",
+      "code_lines": 159,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          141,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/Sanity.lean": {
+      "code_sha256": "92e7c353346273f64176aae2b9e6f4596053febc703d7b490f611ad0f4a6d875",
+      "code_lines": 311,
+      "doc_slots": [
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          42,
+          false,
+          "decl_doc"
+        ],
+        [
+          57,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "decl_doc"
+        ],
+        [
+          61,
+          false,
+          "decl_doc"
+        ],
+        [
+          112,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/U0095Axioms.lean": {
+      "code_sha256": "9805f5aeddaa3c6d3ee56694e402c47883e05f40a4232450885faabe625412d7",
+      "code_lines": 365,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "mod_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          177,
+          false,
+          "mod_doc"
+        ],
+        [
+          204,
+          false,
+          "decl_doc"
+        ],
+        [
+          277,
+          false,
+          "mod_doc"
+        ],
+        [
+          277,
+          false,
+          "decl_doc"
+        ],
+        [
+          281,
+          false,
+          "decl_doc"
+        ],
+        [
+          300,
+          false,
+          "decl_doc"
+        ],
+        [
+          312,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "DobbinsLeeOrderTypeThreeInterior/Verify.lean": {
+      "code_sha256": "3a1e28f7785c91463291e956bee5c1e6b5c63ed0a6188cb60d24392acf407815",
+      "code_lines": 50,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "6b9febd4f52caca1de52704ac5ef0be569624b6ef255e6f5440c06b34da21bd6",
+    "lakefile.toml": "a976ab179d36d9dcaca37919c2235516dffd11419542d4be39b53a0b809dc623"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_len",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_ne_empty",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_len",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_ne_nil",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_neg",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_pos",
+      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_neg"
+    ],
+    "nonvacuous_witnesses": 3,
+    "positive_tests": 27,
+    "negative_tests": 26,
+    "errors": []
+  },
+  "declarations_verified": 48,
+  "axioms_stdout_sha256": "2d3f666a195bdcc34afd4656339d96bbd82a9a6711850f6dfdd449c52ab59344",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -151,13 +797,12 @@
     ],
     "custom_definition_count": 36,
     "spec_comparator_checked": 43,
-    "spec_mismatches": [],
-    "stderr_tail": ""
+    "spec_mismatches": []
   },
   "kernel_fidelity": {
     "ok": true,
     "errors": [],
-    "spec_module": "DobbinsLeeOrderTypeThreeInterior.Spec",
+    "spec_module": "Challenge",
     "statements": {
       "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str": "DobbinsLeeOrderTypeThreeInterior.renderSortedSigns DobbinsLeeOrderTypeThreeInterior.u0095Chi = DobbinsLeeOrderTypeThreeInterior.u0095Str",
       "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det": "∀ (x a b c d : ℝ × ℝ), DobbinsLeeOrderTypeThreeInterior.orientDet x a b * DobbinsLeeOrderTypeThreeInterior.orientDet x c d - DobbinsLeeOrderTypeThreeInterior.orientDet x a c * DobbinsLeeOrderTypeThreeInterior.orientDet x b d + DobbinsLeeOrderTypeThreeInterior.orientDet x a d * DobbinsLeeOrderTypeThreeInterior.orientDet x b c = 0",
@@ -1023,88 +1668,15 @@
         "name": "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_neg",
         "statement": "DobbinsLeeOrderTypeThreeInterior.nearMissPointsInt 9 ≠ (0, 0)"
       }
-    ],
-    "bridges": [],
-    "packet_sha256": "5b3b26928c9ed4fd19182183bbfe8d6facccaec7e78c31c7cc7880a5cd814331"
+    ]
   },
-  "target": "DobbinsLeeOrderTypeThreeInterior",
-  "spec_file": "DobbinsLeeOrderTypeThreeInterior/Spec.lean",
-  "blind_spec_file": null,
-  "sanity_file": "DobbinsLeeOrderTypeThreeInterior/Sanity.lean",
-  "source_doc": "/Users/tyler/repos/mathdisc/.runs/fleet-top10/lab/pods/dobbins-lee-order-type-three-interior/theoretician/report.md",
-  "source_files": 9,
-  "sources_sha256": "af4f25589fef5843f74223e1092daf99490f19bf06830ef12e38781f7555173a",
-  "allow_native_decide": false,
-  "fidelity_mode": true,
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Spec.lean",
-    "theorems": [
-      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_alt",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_simple",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.convexChi5_threeTermGP",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.closed_claim_nonvacuous",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_orientDet_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_Realizes_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsRealizable_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_negChi_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAlternating_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimple_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesThreeTermGP_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesGeneralGP_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_SatisfiesExchangeB2_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsAcyclicCircuits_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovector_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsSimpleAbstractOrderType_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsHullExtreme_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsTriangleInterior_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_isolatingVec_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_IsCovectorExtreme_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_HasExactlyThree_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_len",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Str_ne_empty",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_len",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sortedTriples12_ne_nil",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_renderSortedSigns_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095SortedSign_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095Chi_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_sameTripleSet_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_u0095NeighbourChi_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPointsInt_neg",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_pos",
-      "DobbinsLeeOrderTypeThreeInteriorSanity.sanity_nearMissPoints_neg"
-    ],
-    "nonvacuous_witnesses": 3,
-    "positive_tests": 30,
-    "negative_tests": 26,
-    "errors": []
+  "axioms_out": "DobbinsLeeOrderTypeThreeInterior/axioms.out",
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "6b9febd4f52caca1de52704ac5ef0be569624b6ef255e6f5440c06b34da21bd6",
+      "reason": "manifest-name-sync"
+    }
   },
-  "blind_spec": null
+  "source_doc_sha256": "27d62f7b8e025a9287babaec629b3d70d358e777e74bf61177bad4246b20c138"
 }

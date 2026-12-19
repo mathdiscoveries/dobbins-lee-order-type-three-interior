@@ -310,115 +310,115 @@ private lemma tournament4_has_source
   · refine ⟨0, fun q hq => ?_⟩; fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 1, 2; 3 beats 0 -> 3 must beat 1 and 2 else 3-cycle
     refine ⟨3, fun q hq => ?_⟩
-    have r30_1 : r 3 0 = 1 := by omega
-    have r31_1 : r 3 1 = 1 := by
+    have hr30_1 : r 3 0 = 1 := by omega
+    have hr31_1 : r 3 1 = 1 := by
       rcases h31 with h | h
       · exact h
-      · exfalso; exact hno3 0 1 3 (by decide) (by decide) (by decide) ⟨c01, by omega, r30_1⟩
-    have r32_1 : r 3 2 = 1 := by
+      · exfalso; exact hno3 0 1 3 (by decide) (by decide) (by decide) ⟨c01, by omega, hr30_1⟩
+    have hr32_1 : r 3 2 = 1 := by
       rcases h23 with h | h
-      · exfalso; exact hno3 0 2 3 (by decide) (by decide) (by decide) ⟨c02, h, r30_1⟩
+      · exfalso; exact hno3 0 2 3 (by decide) (by decide) (by decide) ⟨c02, h, hr30_1⟩
       · omega
     fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 1, 3; 2 beats 0 -> 2 is source
     refine ⟨2, fun q hq => ?_⟩
-    have r20_1 : r 2 0 = 1 := by omega
-    have r21_1 : r 2 1 = 1 := by
+    have hr20_1 : r 2 0 = 1 := by omega
+    have hr21_1 : r 2 1 = 1 := by
       rcases h12 with h | h
-      · exfalso; exact hno3 0 1 2 (by decide) (by decide) (by decide) ⟨c01, h, r20_1⟩
+      · exfalso; exact hno3 0 1 2 (by decide) (by decide) (by decide) ⟨c01, h, hr20_1⟩
       · omega
-    have r23_1 : r 2 3 = 1 := by
+    have hr23_1 : r 2 3 = 1 := by
       rcases h23 with h | h
       · exact h
-      · exfalso; exact hno3 0 3 2 (by decide) (by decide) (by decide) ⟨c03, by omega, r20_1⟩
+      · exfalso; exact hno3 0 3 2 (by decide) (by decide) (by decide) ⟨c03, by omega, hr20_1⟩
     fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 1; 2 and 3 beat 0 -> winner of (2,3) is source
-    have r20_1 : r 2 0 = 1 := by omega
-    have r30_1 : r 3 0 = 1 := by omega
-    rcases h23 with r23_1 | r23_m1
+    have hr20_1 : r 2 0 = 1 := by omega
+    have hr30_1 : r 3 0 = 1 := by omega
+    rcases h23 with hr23_1 | hr23_m1
     · refine ⟨2, fun q hq => ?_⟩
-      have r21_1 : r 2 1 = 1 := by
+      have hr21_1 : r 2 1 = 1 := by
         rcases h12 with h | h
-        · exfalso; exact hno3 0 1 2 (by decide) (by decide) (by decide) ⟨c01, h, r20_1⟩
+        · exfalso; exact hno3 0 1 2 (by decide) (by decide) (by decide) ⟨c01, h, hr20_1⟩
         · omega
       fin_cases q <;> first | exact absurd rfl hq | assumption
     · refine ⟨3, fun q hq => ?_⟩
-      have r32_1 : r 3 2 = 1 := by omega
-      have r31_1 : r 3 1 = 1 := by
+      have hr32_1 : r 3 2 = 1 := by omega
+      have hr31_1 : r 3 1 = 1 := by
         rcases h31 with h | h
         · exact h
-        · exfalso; exact hno3 0 1 3 (by decide) (by decide) (by decide) ⟨c01, by omega, r30_1⟩
+        · exfalso; exact hno3 0 1 3 (by decide) (by decide) (by decide) ⟨c01, by omega, hr30_1⟩
       fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 2, 3; 1 beats 0 -> 1 is source
     refine ⟨1, fun q hq => ?_⟩
-    have r10_1 : r 1 0 = 1 := by omega
-    have r12_1 : r 1 2 = 1 := by
+    have hr10_1 : r 1 0 = 1 := by omega
+    have hr12_1 : r 1 2 = 1 := by
       rcases h12 with h | h
       · exact h
-      · exfalso; exact hno3 0 2 1 (by decide) (by decide) (by decide) ⟨c02, by omega, r10_1⟩
-    have r13_1 : r 1 3 = 1 := by
+      · exfalso; exact hno3 0 2 1 (by decide) (by decide) (by decide) ⟨c02, by omega, hr10_1⟩
+    have hr13_1 : r 1 3 = 1 := by
       rcases h31 with h | h
-      · exfalso; exact hno3 0 3 1 (by decide) (by decide) (by decide) ⟨c03, h, r10_1⟩
+      · exfalso; exact hno3 0 3 1 (by decide) (by decide) (by decide) ⟨c03, h, hr10_1⟩
       · omega
     fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 2; 1 and 3 beat 0 -> winner of (1,3) is source
-    have r10_1 : r 1 0 = 1 := by omega
-    have r30_1 : r 3 0 = 1 := by omega
-    rcases h31 with r31_1 | r31_m1
+    have hr10_1 : r 1 0 = 1 := by omega
+    have hr30_1 : r 3 0 = 1 := by omega
+    rcases h31 with hr31_1 | hr31_m1
     · refine ⟨3, fun q hq => ?_⟩
-      have r32_1 : r 3 2 = 1 := by
+      have hr32_1 : r 3 2 = 1 := by
         rcases h23 with h | h
-        · exfalso; exact hno3 0 2 3 (by decide) (by decide) (by decide) ⟨c02, h, r30_1⟩
+        · exfalso; exact hno3 0 2 3 (by decide) (by decide) (by decide) ⟨c02, h, hr30_1⟩
         · omega
       fin_cases q <;> first | exact absurd rfl hq | assumption
     · refine ⟨1, fun q hq => ?_⟩
-      have r13_1 : r 1 3 = 1 := by omega
-      have r12_1 : r 1 2 = 1 := by
+      have hr13_1 : r 1 3 = 1 := by omega
+      have hr12_1 : r 1 2 = 1 := by
         rcases h12 with h | h
         · exact h
-        · exfalso; exact hno3 0 2 1 (by decide) (by decide) (by decide) ⟨c02, by omega, r10_1⟩
+        · exfalso; exact hno3 0 2 1 (by decide) (by decide) (by decide) ⟨c02, by omega, hr10_1⟩
       fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 0 beats 3; 1 and 2 beat 0 -> winner of (1,2) is source
-    have r10_1 : r 1 0 = 1 := by omega
-    have r20_1 : r 2 0 = 1 := by omega
-    rcases h12 with r12_1 | r12_m1
+    have hr10_1 : r 1 0 = 1 := by omega
+    have hr20_1 : r 2 0 = 1 := by omega
+    rcases h12 with hr12_1 | hr12_m1
     · refine ⟨1, fun q hq => ?_⟩
-      have r13_1 : r 1 3 = 1 := by
+      have hr13_1 : r 1 3 = 1 := by
         rcases h31 with h | h
-        · exfalso; exact hno3 0 3 1 (by decide) (by decide) (by decide) ⟨c03, h, r10_1⟩
+        · exfalso; exact hno3 0 3 1 (by decide) (by decide) (by decide) ⟨c03, h, hr10_1⟩
         · omega
       fin_cases q <;> first | exact absurd rfl hq | assumption
     · refine ⟨2, fun q hq => ?_⟩
-      have r21_1 : r 2 1 = 1 := by omega
-      have r23_1 : r 2 3 = 1 := by
+      have hr21_1 : r 2 1 = 1 := by omega
+      have hr23_1 : r 2 3 = 1 := by
         rcases h23 with h | h
         · exact h
-        · exfalso; exact hno3 0 3 2 (by decide) (by decide) (by decide) ⟨c03, by omega, r20_1⟩
+        · exfalso; exact hno3 0 3 2 (by decide) (by decide) (by decide) ⟨c03, by omega, hr20_1⟩
       fin_cases q <;> first | exact absurd rfl hq | assumption
   · -- 1, 2, 3 all beat 0 -> pick source among {1, 2, 3}
-    have r10_1 : r 1 0 = 1 := by omega
-    have r20_1 : r 2 0 = 1 := by omega
-    have r30_1 : r 3 0 = 1 := by omega
-    rcases h12 with r12_1 | r12_m1
-    · rcases h31 with r31_1 | r31_m1
+    have hr10_1 : r 1 0 = 1 := by omega
+    have hr20_1 : r 2 0 = 1 := by omega
+    have hr30_1 : r 3 0 = 1 := by omega
+    rcases h12 with hr12_1 | hr12_m1
+    · rcases h31 with hr31_1 | hr31_m1
       · refine ⟨3, fun q hq => ?_⟩
-        have r32_1 : r 3 2 = 1 := by
+        have hr32_1 : r 3 2 = 1 := by
           rcases h23 with h | h
-          · exfalso; exact hno3 1 2 3 (by decide) (by decide) (by decide) ⟨r12_1, h, r31_1⟩
+          · exfalso; exact hno3 1 2 3 (by decide) (by decide) (by decide) ⟨hr12_1, h, hr31_1⟩
           · omega
         fin_cases q <;> first | exact absurd rfl hq | assumption
       · refine ⟨1, fun q hq => ?_⟩
-        have r13_1 : r 1 3 = 1 := by omega
+        have hr13_1 : r 1 3 = 1 := by omega
         fin_cases q <;> first | exact absurd rfl hq | assumption
-    · have r21_1 : r 2 1 = 1 := by omega
-      rcases h23 with r23_1 | r23_m1
+    · have hr21_1 : r 2 1 = 1 := by omega
+      rcases h23 with hr23_1 | hr23_m1
       · refine ⟨2, fun q hq => ?_⟩; fin_cases q <;> first | exact absurd rfl hq | assumption
       · refine ⟨3, fun q hq => ?_⟩
-        have r32_1 : r 3 2 = 1 := by omega
-        have r31_1 : r 3 1 = 1 := by
+        have hr32_1 : r 3 2 = 1 := by omega
+        have hr31_1 : r 3 1 = 1 := by
           rcases h31 with h | h
           · exact h
-          · exfalso; exact hno3 3 2 1 (by decide) (by decide) (by decide) ⟨r32_1, r21_1, by omega⟩
+          · exfalso; exact hno3 3 2 1 (by decide) (by decide) (by decide) ⟨hr32_1, hr21_1, by omega⟩
         fin_cases q <;> first | exact absurd rfl hq | assumption
 
 /-- Core 6-distinct-elements step: 3-term GP forbids all 4 terms of general GP having the same sign. -/

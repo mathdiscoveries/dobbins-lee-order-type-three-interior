@@ -20,7 +20,7 @@ near-miss / one-sign-flipped neighbour realization control.
 
 @[expose] public section
 
-namespace DobbinsLeeOrderTypeThreeInteriorChallenge
+namespace DobbinsLeeOrderTypeThreeInterior
 
 /-- Twice the signed area (orientation determinant) of three points `p, q, r ∈ ℝ²`:
     `[pqr] = (q₁ - p₁)(r₂ - p₂) - (q₂ - p₂)(r₁ - p₁)`. -/
@@ -298,4 +298,4 @@ theorem nearMiss_agrees_except_9_10_11 :
     u0095Chi 9 10 11 = -1 := by
   sorry
 
-end DobbinsLeeOrderTypeThreeInteriorChallenge
+end DobbinsLeeOrderTypeThreeInterior

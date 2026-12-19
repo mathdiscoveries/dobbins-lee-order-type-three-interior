@@ -60,7 +60,32 @@
       "identifier": "https://arxiv.org/abs/2503.02336",
       "relation": "references",
       "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://doi.org/10.1201/9781315119601",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.37236/25",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1007/BFb0089253",
+      "relation": "references",
+      "resource_type": "publication-book"
+    },
+    {
+      "identifier": "https://doi.org/10.1145/1064092.1064108",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://doi.org/10.1016/j.comgeo.2005.07.005",
+      "relation": "references",
+      "resource_type": "publication-article"
     }
   ],
-  "notes": "Unrefereed. The credited author built and directed the AI research agents that generated and checked this formalization. No human mathematician has yet refereed the proof."
+  "notes": "Unrefereed. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
 }

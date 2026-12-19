@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
-  description: "A simple abstract order type with exactly 3 interior points can fail to have a planar realization, answering Question 4.5 of Dobbins and Lee. We give a sign table on 12 labels and prove that it defines a simple abstract order type. Hull edges, isolating covectors and enclosing triangles give the same 9 extreme and 3 interior labels. No configuration of real points realizes the table. Each of 31 Grassmann–Plücker inequalities compares two products of absolute determinants. Multiplying the inequalities counts every determinant equally often on both sides and gives M>M. Reversing the orientation of the interior triple gives a realizable order type. Explicit integer coordinates agree with the original table on 219 of its 220 sorted triples. An example announced by Scheucher is reported in a survey to admit no biquadratic final polynomial. Its interior-point count is unspecified, and we claim neither priority nor minimality. Archive and companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
+  description: "A simple abstract order type with exactly 3 interior points can fail to have a planar realization, answering Question 4.5 of Dobbins and Lee. We give a sign table on 12 labels and prove that it defines a simple abstract order type. Hull edges, isolating covectors and enclosing triangles give the same 9 extreme and 3 interior labels. No configuration of real points realizes the table. Each of 31 Grassmann–Plücker inequalities compares two products of absolute determinants. Multiplying the inequalities counts every determinant equally often on both sides and gives M>M. Reversing the orientation of the interior triple gives a realizable order type. Explicit integer coordinates agree with the original table on 219 of its 220 sorted triples. An example announced by Scheucher is reported in a survey to admit no biquadratic final polynomial. Its interior-point count is unspecified, and we claim neither priority nor minimality. Archive and companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -23,14 +23,14 @@ sources:
     location: "https://doi.org/10.5281/zenodo.24692257"
     relationship: formalizes
     author_endorsement: participated
-    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
+    note: "The companion paper. It states and proves in writing all 11 compared statements of this package, and the Lean 4 + Mathlib work formalizes them (Main results: 5 of 5 in Lean; abstract claims: 6 of 6 in Lean). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/dobbins-lee-order-type-three-interior."
   - title: "Oriented matroids"
     authors:
       - "Jürgen Richter-Gebert"
       - "Günter M. Ziegler"
-    id: "https://portal.fis.tum.de/en/publications/oriented-matroids/"
+    id: "https://doi.org/10.1201/9781315119601"
     type: paper
-    location: "Chapter 6 in Handbook of Discrete and Computational Geometry, 3rd ed., pp. 159–184 (2017); editor-hosted full text https://www.csun.edu/~ctoth/Handbook/chap6.pdf"
+    location: "Chapter 6 in Handbook of Discrete and Computational Geometry, 3rd ed., CRC Press, pp. 159–184 (2017); portal https://portal.fis.tum.de/en/publications/oriented-matroids/; editor-hosted full text https://www.csun.edu/~ctoth/Handbook/chap6.pdf"
     relationship: independently-proves
     author_endorsement: not-contacted
     note: "Chapter 6 (Section 6.2.3) read in full via the editor-hosted PDF. Standard reference for chirotope sign axioms, planar orientation determinants, Grassmann-Pluecker relations, and realizability; Lemmas grassmann_plucker_det, threeTermGP_implies_generalGP, and threeTermGP_implies_exchangeB2 prove the planar three-term determinant identity and uniform rank-3 chirotope axiom equivalences."
@@ -51,10 +51,10 @@ sources:
       - "Sonoko Moriyama"
     id: "https://arxiv.org/abs/1204.0645"
     type: paper
-    location: "arXiv:1204.0645v2, Definition 2.1 and Definition 2.2 (2012); Discrete & Computational Geometry 49 (2013), 359–381, journal numbering [to check]"
+    location: "arXiv:1204.0645v2, Definition 2.1 and Definition 2.2 (2012), and CCCG 2010 proceedings paper (both read in full)"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "Extended author version arXiv:1204.0645v2 and 2010 CCCG proceedings paper read in full (journal edition unread [to check]). Adapts Definition 2.1(c)'s sign-implication exchange formulation (converted to the uniform equality axiom SatisfiesExchangeB2 in Defs.lean and verified in Lemma threeTermGP_implies_exchangeB2) and uniformity (Definition 2.2)."
+    note: "Extended author version arXiv:1204.0645v2 and 2010 CCCG proceedings paper read in full (all definition numbering follows arXiv:1204.0645v2). Adapts Definition 2.1(c)'s sign-implication exchange formulation (converted to the uniform equality axiom SatisfiesExchangeB2 in Defs.lean and verified in Lemma threeTermGP_implies_exchangeB2) and uniformity (Definition 2.2)."
   - title: "Inscribable order types"
     authors:
       - "Michael Gene Dobbins"
@@ -64,7 +64,7 @@ sources:
     location: "arXiv:2206.01253v2, Section 4.3, Question 4.5 (p. 25)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Poses Question 4.5 (arXiv v2 read in full; journal version in Discrete Comput. Geom. 72 (2024) unread [to check]). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Scheucher announced a 12-point non-realizable uniform rank-3 oriented matroid without a biquadratic final polynomial (reported in Oriented Matroids Today DS4 v4, Section 3.4); no priority is claimed over that announcement."
+    note: "Poses Question 4.5 (arXiv:2206.01253v2, Section 4.3, p. 25, read in full; question numbering follows arXiv v2). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Scheucher announced a 12-point non-realizable uniform rank-3 oriented matroid without a biquadratic final polynomial (reported in Oriented Matroids Today DS4 v4, Section 3.4); no priority is claimed over that announcement."
   - title: "Every non-Euclidean oriented matroid admits a biquadratic final polynomial"
     authors:
       - "Komei Fukuda"
@@ -85,11 +85,62 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Background enumeration of abstract order types by number of points and convex-hull size (1,683,531 types on 12 points with 9 extreme points); uniqueness and minimality are not claimed in this package."
+  - title: "Combinatorial Geometry of Erdős–Szekeres Type Problems: SAT/ASP Modeling and Linear Subreduction"
+    authors:
+      - "V. Koshelev"
+      - "A. Koshka"
+    id: "https://arxiv.org/abs/2604.20120"
+    type: paper
+    location: "arXiv:2604.20120 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Neighbouring result on SAT/ASP models of signotopes with a general remark that non-realizable signotopes appear from 9 points; no example tied to interior points."
+  - title: "Oriented matroids today"
+    authors:
+      - "Günter M. Ziegler"
+      - "Laura Anderson"
+      - "Kolja Knauer"
+    id: "https://doi.org/10.37236/25"
+    type: paper
+    location: "Electronic Journal of Combinatorics, Dynamic Survey DS4, fourth version (2024); https://www.combinatorics.org/files/Surveys/ds4/ds4v4-2024.pdf"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text of version 4 read (Section 3.4, pp. 11-12). Reports the 11-element biquadratic-certificate threshold and Scheucher's unreferenced 12-element announcement without a biquadratic final polynomial."
+  - title: "Computational Synthetic Geometry"
+    authors:
+      - "Jürgen Bokowski"
+      - "Bernd Sturmfels"
+    id: "https://doi.org/10.1007/BFb0089253"
+    type: book
+    location: "Lecture Notes in Mathematics 1355, Springer (1989)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Paywalled monograph (DOI metadata and secondary literature checked only). Historical background on final polynomials; not used in the Lean proof."
+  - title: "Abstract order type extension and new results on the rectilinear crossing number"
+    authors:
+      - "Oswin Aichholzer"
+      - "Hannes Krasser"
+    id: "https://doi.org/10.1145/1064092.1064108"
+    type: paper
+    location: "Proceedings of the 21st Annual Symposium on Computational Geometry (SoCG 2005), ACM, pp. 91-98"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text of the SoCG author manuscript read (Section 2, Table 1). Classification of realizable order types through 11 points."
+  - title: "Abstract order type extension and new results on the rectilinear crossing number"
+    authors:
+      - "Oswin Aichholzer"
+      - "Hannes Krasser"
+    id: "https://doi.org/10.1016/j.comgeo.2005.07.005"
+    type: paper
+    location: "Computational Geometry 36 (2007), pp. 2-15"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Full text of the expanded author manuscript read (Table 2). Realizable hull-size counts for 6 to 11 points compared against Rote's abstract counts."
 
 related_formalizations: []
 
 status:
-  scope: "Pure-kernel Lean 4 formalization (zero sorry, zero native_decide, standard axioms only). Main results: 5 of 5 in Lean (100%); abstract claims: 6 of 6 in Lean (100%)."
+  scope: "Pure-kernel Lean 4 formalization: Solution.lean and the audited DobbinsLeeOrderTypeThreeInterior library contain zero sorry, zero native_decide, and standard axioms only, while Challenge.lean holds the 11 intentional Palomar Comparator specification sorry placeholders. Main results: 5 of 5 in Lean (100%); abstract claims: 6 of 6 in Lean (100%)."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -98,27 +149,27 @@ automation:
   methods:
     - method: agent
       models: []
-      framework: "AI systems built and directed by Tyler B. Hughes"
-      tool_setup: "AI systems built and directed by Tyler B. Hughes using Lean 4.35.0 and Mathlib v4.35.0."
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "local machine"
-      prompting_notes: "Statement-first Lean 4 formalization with cross-model blind back-translation and fidelity audit."
+      prompting_notes: "Statement-first Lean 4 + Mathlib formalization with automated statement-fidelity verification."
   spend_usd: "not tracked"
-  notes: "Generated and checked by AI systems built and directed by Tyler B. Hughes. No human mathematician has yet refereed the proof."
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library) performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "None. All 11 compared statements match the companion paper at exact fidelity (verified by cross-model blind back-translation and audit)."
+  divergences: "None. All 11 compared statements match the companion paper at exact fidelity (documented in DobbinsLeeOrderTypeThreeInterior/fidelity.json)."
 
 review:
   status: agent-reviewed
   reviewers:
-    - "AI review agents directed by Tyler B. Hughes"
-  notes: "Checked locally via DobbinsLeeOrderTypeThreeInterior/Verify.lean (48 public declarations; zero sorry, zero native_decide, standard axioms only) and DobbinsLeeOrderTypeThreeInterior/Sanity.lean (56 non-vacuity and definition calibration theorems). No human mathematician has yet refereed the proof."
+    - "AI review systems"
+  notes: "Automated statement-fidelity assessment documented in `DobbinsLeeOrderTypeThreeInterior/fidelity.json` examined all 11 compared theorem statements (`u0095Chi_matches_str` through `nearMiss_agrees_except_9_10_11`), the 26 named specification declarations in `Challenge.lean` (25 definitions and the `IsCovector` inductive: `orientDet`, `Realizes`, `IsRealizable`, `negChi`, `IsAlternating`, `IsSimple`, `SatisfiesThreeTermGP`, `SatisfiesGeneralGP`, `SatisfiesExchangeB2`, `IsAcyclicCircuits`, `IsCovector`, `IsSimpleAbstractOrderType`, `IsHullExtreme`, `IsTriangleInterior`, `isolatingVec`, `IsCovectorExtreme`, `HasExactlyThree`, `u0095Str`, `sortedTriples12`, `renderSortedSigns`, `u0095SortedSign`, `u0095Chi`, `sameTripleSet`, `u0095NeighbourChi`, `nearMissPointsInt`, `nearMissPoints`; implementation-only helper declarations such as `CertLine`, `u0095Cert`, and `orientDetInt` are outside that specification inventory), the hypothesis-satisfiability witnesses and affirmative/negative definition calibration tests in `DobbinsLeeOrderTypeThreeInterior/Sanity.lean`, and integer/real sign-negation domain guards by comparing every formal theorem statement, quantifier, binder, and scope boundary against the informal mathematical statements (recording 11 of 11 claims as `exact` and signing off all static unary-negation flags in the claim-mapping ledger and signoffs). Mechanically, 48 explicitly listed public theorems and lemmas in `DobbinsLeeOrderTypeThreeInterior` (re-exported directly by `Solution.lean`; public definitions and structures are not queried by `#print axioms`) are checked locally via `DobbinsLeeOrderTypeThreeInterior/Verify.lean` (zero `sorry`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only, while `Challenge.lean` holds 11 intentional Palomar Comparator `sorry` placeholders); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
-  namespace: "DobbinsLeeOrderTypeThreeInteriorChallenge"
+  namespace: "DobbinsLeeOrderTypeThreeInterior"
   theorems:
     - name: "u0095Chi_matches_str"
       informal: "Restricting u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the 220-character sign string u0095Str (Proposition 6)."
@@ -143,4 +194,4 @@ alignment:
     - name: "nearMiss_agrees_except_9_10_11"
       informal: "nearMissPoints agrees in orientation with u0095Chi on 219 of 220 sorted triples, disagreeing exclusively on (9, 10, 11) where the orientation determinant is +6 vs sign -1 (Proposition 11)."
 
-acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Jürgen Richter-Gebert, Jürgen Bokowski, Komei Fukuda, and Michael Gene Dobbins and cited authors in sources."
+acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Jürgen Richter-Gebert, Jürgen Bokowski, Komei Fukuda, and Michael Gene Dobbins and cited authors in sources; neighbouring results found in the full prior-work search: V. Koshelev and A. Koshka, Combinatorial Geometry of Erdős–Szekeres Type Problems: SAT/ASP Modeling and Linear Subreduction (arXiv:2604.20120, 2026)."

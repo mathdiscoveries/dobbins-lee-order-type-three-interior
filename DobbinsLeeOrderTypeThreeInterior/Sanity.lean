@@ -5,7 +5,7 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import DobbinsLeeOrderTypeThreeInterior.Defs
+public import DobbinsLeeOrderTypeThreeInterior
 
 import Mathlib.Data.Fintype.Fin
 import Mathlib.Tactic.FinCases
@@ -13,16 +13,16 @@ import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.NormNum
 
 /-!
-# Definition Sanity and Non-Vacuity Witnesses for `DobbinsLeeOrderTypeThreeInterior.Spec`
+# Definition Sanity and Hypothesis-Satisfiability Witnesses for `DobbinsLeeOrderTypeThreeInterior`
 
-Every test is a named `theorem` referencing the frozen `DobbinsLeeOrderTypeThreeInterior.Spec`
+Every test is a named `theorem` referencing the frozen `Challenge.lean`
 definitions and proved using only Lean's standard axioms (zero `sorry`, zero `native_decide`).
 
-* Non-vacuity witnesses for all 3 quantified theorems in `Spec.lean`
+* Hypothesis-satisfiability witnesses for all 3 quantified theorems in `Challenge.lean`
   (`grassmann_plucker_det`, `threeTermGP_implies_generalGP`, `threeTermGP_implies_exchangeB2`);
-  the remaining 8 theorems in `Spec.lean` are closed propositions with 0 binders.
+  the remaining 8 theorems in `Challenge.lean` are closed propositions with 0 binders.
 * Affirmative and negative definition calibration tests covering every definition on the
-  Trusted Definition Surface of `Spec.lean`.
+  Trusted Definition Surface of `Challenge.lean`.
 -/
 
 @[expose] public section
@@ -156,7 +156,7 @@ private lemma convexChi5_threeTermGP : SatisfiesThreeTermGP convexChi5 := by
   · rintro ⟨h0, h1, h2⟩; rcases h.1 with (k | k) | k <;> exact k (by assumption)
   · rintro ⟨h0, h1, h2⟩; rcases h.2 with (k | k) | k <;> exact k (by assumption)
 
-/-! ### Non-vacuity witnesses for all 3 quantified theorems in `Spec.lean` -/
+/-! ### Hypothesis-satisfiability witnesses for all 3 quantified theorems in `Challenge.lean` -/
 
 theorem closed_claim_nonvacuous :
     (fun _ : Prop => True) (IsSimpleAbstractOrderType u0095Chi) :=
@@ -180,7 +180,7 @@ theorem threeTermGP_implies_exchangeB2_nonvacuous :
   ⟨5, convexChi5, convexChi5_alt, convexChi5_simple, convexChi5_threeTermGP,
     0, 1, 2, 2, 3, 4, by decide, trivial⟩
 
-/-! ### Affirmative and negative calibration tests for every definition in `Spec.lean` -/
+/-! ### Affirmative and negative calibration tests for every definition in `Challenge.lean` -/
 
 -- 1. orientDet
 theorem sanity_orientDet_pos : orientDet (0, 0) (4, 0) (2, 1) = 4 := by
