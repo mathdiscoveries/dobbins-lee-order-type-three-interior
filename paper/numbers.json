@@ -1,0 +1,442 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "table_size",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "all_basis_pairs",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "axioms",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "three_definitions",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "hull_cycle",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "all_plus",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "general_position",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "interior_triple_only",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "bracket_cancellation",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "single_flip_breaks_forcing",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "unit_weights",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "factor_exponents",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "cert_rows_a": "1 & 7 & $(0,1,3,5)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n2 & 9 & $(0,1,10,11)$ & \\texttt{{-}{-}+} & $t_2$ & $t_1$ \\\\\n3 & 2 & $(0,3,4,8)$ & \\texttt{{-}+{-}} & $t_1$ & $t_0$ \\\\\n4 & 0 & $(2,3,6,9)$ & \\texttt{{-}++} & $t_0$ & $t_2$ \\\\\n5 & 0 & $(2,4,8,10)$ & \\texttt{{-}{-}+} & $t_2$ & $t_0$ \\\\\n6 & 7 & $(0,2,5,6)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n7 & 2 & $(0,5,9,11)$ & \\texttt{{-}+{-}} & $t_1$ & $t_0$ \\\\\n8 & 5 & $(0,2,9,11)$ & \\texttt{{-}++} & $t_0$ & $t_1$ \\\\\n9 & 10 & $(0,2,6,9)$ & \\texttt{{-}+{-}} & $t_1$ & $t_0$ \\\\\n10 & 0 & $(3,5,6,9)$ & \\texttt{{-}+{-}} & $t_1$ & $t_0$ \\\\\n11 & 3 & $(0,5,7,9)$ & \\texttt{{-}++} & $t_0$ & $t_1$ \\\\",
+    "cert_rows_b": "12 & 6 & $(0,4,7,11)$ & \\texttt{+{-}+} & $t_1$ & $t_0$ \\\\\n13 & 11 & $(0,4,6,9)$ & \\texttt{{-}++} & $t_0$ & $t_2$ \\\\\n14 & 0 & $(4,6,10,11)$ & \\texttt{+{-}{-}} & $t_0$ & $t_2$ \\\\\n15 & 8 & $(0,4,10,11)$ & \\texttt{+{-}+} & $t_1$ & $t_0$ \\\\\n16 & 11 & $(0,5,9,10)$ & \\texttt{{-}+{-}} & $t_1$ & $t_2$ \\\\\n17 & 9 & $(0,8,10,11)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n18 & 1 & $(3,5,7,10)$ & \\texttt{{-}++} & $t_0$ & $t_2$ \\\\\n19 & 1 & $(3,5,9,10)$ & \\texttt{++{-}} & $t_2$ & $t_0$ \\\\\n20 & 7 & $(1,3,9,10)$ & \\texttt{+{-}{-}} & $t_0$ & $t_2$ \\\\\n21 & 9 & $(1,4,5,11)$ & \\texttt{++{-}} & $t_2$ & $t_1$ \\\\\n22 & 9 & $(2,3,4,5)$ & \\texttt{+{-}+} & $t_1$ & $t_0$ \\\\",
+    "cert_rows_c": "23 & 2 & $(3,4,7,8)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n24 & 2 & $(3,4,7,9)$ & \\texttt{{-}{-}+} & $t_2$ & $t_1$ \\\\\n25 & 7 & $(2,3,5,6)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n26 & 9 & $(2,6,10,11)$ & \\texttt{++{-}} & $t_2$ & $t_1$ \\\\\n27 & 7 & $(3,4,5,6)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n28 & 4 & $(5,6,7,11)$ & \\texttt{+{-}+} & $t_1$ & $t_2$ \\\\\n29 & 11 & $(4,5,8,10)$ & \\texttt{+{-}{-}} & $t_0$ & $t_1$ \\\\\n30 & 11 & $(4,6,7,9)$ & \\texttt{++{-}} & $t_2$ & $t_0$ \\\\\n31 & 9 & $(7,8,10,11)$ & \\texttt{{-}{-}+} & $t_2$ & $t_1$ \\\\"
+  },
+  "values": {
+    "agree": {
+      "auxiliary": false,
+      "key": "agree",
+      "note": "",
+      "ratio": null,
+      "raw": "219",
+      "tex": "219",
+      "word": "two hundred nineteen"
+    },
+    "agreement": {
+      "auxiliary": false,
+      "key": "agreement",
+      "note": "",
+      "ratio": "219 of 220",
+      "raw": "219/220",
+      "tex": "219 of 220",
+      "word": null
+    },
+    "b2_bad": {
+      "auxiliary": false,
+      "key": "b2_bad",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "b2_classes": {
+      "auxiliary": false,
+      "key": "b2_classes",
+      "note": "",
+      "ratio": null,
+      "raw": "145200",
+      "tex": "145{,}200",
+      "word": "one hundred forty-five thousand two hundred"
+    },
+    "b2_orbit": {
+      "auxiliary": false,
+      "key": "b2_orbit",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "basis_pairs": {
+      "auxiliary": false,
+      "key": "basis_pairs",
+      "note": "",
+      "ratio": null,
+      "raw": "1742400",
+      "tex": "1{,}742{,}400",
+      "word": null
+    },
+    "cert_lines": {
+      "auxiliary": false,
+      "key": "cert_lines",
+      "note": "",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "circuit_bad": {
+      "auxiliary": false,
+      "key": "circuit_bad",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "circuit_checks": {
+      "auxiliary": false,
+      "key": "circuit_checks",
+      "note": "",
+      "ratio": null,
+      "raw": "495",
+      "tex": "495",
+      "word": "four hundred ninety-five"
+    },
+    "coordinates": {
+      "auxiliary": false,
+      "key": "coordinates",
+      "note": "",
+      "ratio": null,
+      "raw": "$0\\colon(4,0)$, $1\\colon(7,0)$, $2\\colon(10,1)$, $3\\colon(11,6)$, $4\\colon(11,10)$, $5\\colon(2,10)$, $6\\colon(1,8)$, $7\\colon(0,4)$, $8\\colon(1,1)$, $9\\colon(8,3)$, $10\\colon(5,5)$, $11\\colon(2,5)$",
+      "tex": "$0\\colon(4,0)$, $1\\colon(7,0)$, $2\\colon(10,1)$, $3\\colon(11,6)$, $4\\colon(11,10)$, $5\\colon(2,10)$, $6\\colon(1,8)$, $7\\colon(0,4)$, $8\\colon(1,1)$, $9\\colon(8,3)$, $10\\colon(5,5)$, $11\\colon(2,5)$",
+      "word": null
+    },
+    "count_first": {
+      "auxiliary": false,
+      "key": "count_first",
+      "note": "",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "count_last": {
+      "auxiliary": false,
+      "key": "count_last",
+      "note": "",
+      "ratio": null,
+      "raw": "33",
+      "tex": "33",
+      "word": "thirty-three"
+    },
+    "count_middle": {
+      "auxiliary": false,
+      "key": "count_middle",
+      "note": "",
+      "ratio": null,
+      "raw": "51",
+      "tex": "51",
+      "word": "fifty-one"
+    },
+    "covectors": {
+      "auxiliary": false,
+      "key": "covectors",
+      "note": "",
+      "ratio": null,
+      "raw": "531",
+      "tex": "531",
+      "word": "five hundred thirty-one"
+    },
+    "degree": {
+      "auxiliary": false,
+      "key": "degree",
+      "note": "",
+      "ratio": null,
+      "raw": "62",
+      "tex": "62",
+      "word": "sixty-two"
+    },
+    "det": {
+      "auxiliary": false,
+      "key": "det",
+      "note": "",
+      "ratio": null,
+      "raw": "6",
+      "tex": "6",
+      "word": "six"
+    },
+    "distinct": {
+      "auxiliary": false,
+      "key": "distinct",
+      "note": "",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "double_triples": {
+      "auxiliary": false,
+      "key": "double_triples",
+      "note": "",
+      "ratio": null,
+      "raw": "$(0,9,11)$ and $(4,6,11)$",
+      "tex": "$(0,9,11)$ and $(4,6,11)$",
+      "word": null
+    },
+    "doubles": {
+      "auxiliary": false,
+      "key": "doubles",
+      "note": "",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "failed_lines": {
+      "auxiliary": false,
+      "key": "failed_lines",
+      "note": "",
+      "ratio": null,
+      "raw": "2, 16, 17, 26 and 31",
+      "tex": "2, 16, 17, 26 and 31",
+      "word": null
+    },
+    "failing": {
+      "auxiliary": false,
+      "key": "failing",
+      "note": "",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "flip": {
+      "auxiliary": false,
+      "key": "flip",
+      "note": "",
+      "ratio": null,
+      "raw": "(9,10,11)",
+      "tex": "(9,10,11)",
+      "word": null
+    },
+    "flip_sign": {
+      "auxiliary": false,
+      "key": "flip_sign",
+      "note": "",
+      "ratio": null,
+      "raw": "-1",
+      "tex": "-1",
+      "word": "minus one"
+    },
+    "gp_bad": {
+      "auxiliary": false,
+      "key": "gp_bad",
+      "note": "",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "gp_checks": {
+      "auxiliary": false,
+      "key": "gp_checks",
+      "note": "",
+      "ratio": null,
+      "raw": "3960",
+      "tex": "3960",
+      "word": "three thousand nine hundred sixty"
+    },
+    "hull_count": {
+      "auxiliary": false,
+      "key": "hull_count",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "hull_last": {
+      "auxiliary": false,
+      "key": "hull_last",
+      "note": "",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "inside_first": {
+      "auxiliary": false,
+      "key": "inside_first",
+      "note": "",
+      "ratio": null,
+      "raw": "9",
+      "tex": "9",
+      "word": "nine"
+    },
+    "inside_last": {
+      "auxiliary": false,
+      "key": "inside_last",
+      "note": "",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "inside_middle": {
+      "auxiliary": false,
+      "key": "inside_middle",
+      "note": "",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "interior_count": {
+      "auxiliary": false,
+      "key": "interior_count",
+      "note": "",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "labels": {
+      "auxiliary": false,
+      "key": "labels",
+      "note": "",
+      "ratio": null,
+      "raw": "12",
+      "tex": "12",
+      "word": "twelve"
+    },
+    "minus_list": {
+      "auxiliary": false,
+      "key": "minus_list",
+      "note": "",
+      "ratio": null,
+      "raw": "$(0,3,9)$, $(0,4,9)$, $(0,5,9)$, $(0,5,10)$, $(0,6,9)$, $(0,6,10)$, $(0,7,9)$, $(0,7,10)$, $(0,7,11)$, $(0,8,9)$, $(0,8,10)$, $(0,8,11)$, $(1,5,9)$, $(1,5,10)$, $(1,6,9)$, $(1,6,10)$, $(1,7,9)$, $(1,7,10)$, $(1,7,11)$, $(1,8,9)$, $(1,8,10)$, $(1,8,11)$, $(2,6,9)$, $(2,6,10)$, $(2,7,9)$, $(2,7,10)$, $(2,7,11)$, $(2,8,9)$, $(2,8,10)$, $(2,8,11)$, $(3,7,10)$, $(3,7,11)$, $(3,8,10)$, $(3,8,11)$, $(3,9,10)$, $(3,9,11)$, $(3,10,11)$, $(4,8,10)$, $(4,8,11)$, $(4,9,10)$, $(4,9,11)$, $(4,10,11)$, $(5,9,10)$, $(5,9,11)$, $(5,10,11)$, $(6,9,10)$, $(6,9,11)$, $(6,10,11)$, $(9,10,11)$",
+      "tex": "$(0,3,9)$, $(0,4,9)$, $(0,5,9)$, $(0,5,10)$, $(0,6,9)$, $(0,6,10)$, $(0,7,9)$, $(0,7,10)$, $(0,7,11)$, $(0,8,9)$, $(0,8,10)$, $(0,8,11)$, $(1,5,9)$, $(1,5,10)$, $(1,6,9)$, $(1,6,10)$, $(1,7,9)$, $(1,7,10)$, $(1,7,11)$, $(1,8,9)$, $(1,8,10)$, $(1,8,11)$, $(2,6,9)$, $(2,6,10)$, $(2,7,9)$, $(2,7,10)$, $(2,7,11)$, $(2,8,9)$, $(2,8,10)$, $(2,8,11)$, $(3,7,10)$, $(3,7,11)$, $(3,8,10)$, $(3,8,11)$, $(3,9,10)$, $(3,9,11)$, $(3,10,11)$, $(4,8,10)$, $(4,8,11)$, $(4,9,10)$, $(4,9,11)$, $(4,10,11)$, $(5,9,10)$, $(5,9,11)$, $(5,10,11)$, $(6,9,10)$, $(6,9,11)$, $(6,10,11)$, $(9,10,11)$",
+      "word": null
+    },
+    "multiplicity": {
+      "auxiliary": false,
+      "key": "multiplicity",
+      "note": "",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "negative": {
+      "auxiliary": false,
+      "key": "negative",
+      "note": "",
+      "ratio": null,
+      "raw": "49",
+      "tex": "49",
+      "word": "forty-nine"
+    },
+    "positive": {
+      "auxiliary": false,
+      "key": "positive",
+      "note": "",
+      "ratio": null,
+      "raw": "171",
+      "tex": "171",
+      "word": "one hundred seventy-one"
+    },
+    "singles": {
+      "auxiliary": false,
+      "key": "singles",
+      "note": "",
+      "ratio": null,
+      "raw": "58",
+      "tex": "58",
+      "word": "fifty-eight"
+    },
+    "triangle_first": {
+      "auxiliary": false,
+      "key": "triangle_first",
+      "note": "",
+      "ratio": null,
+      "raw": "(0,1,3)",
+      "tex": "(0,1,3)",
+      "word": null
+    },
+    "triangle_last": {
+      "auxiliary": false,
+      "key": "triangle_last",
+      "note": "",
+      "ratio": null,
+      "raw": "(0,4,7)",
+      "tex": "(0,4,7)",
+      "word": null
+    },
+    "triangle_middle": {
+      "auxiliary": false,
+      "key": "triangle_middle",
+      "note": "",
+      "ratio": null,
+      "raw": "(0,2,5)",
+      "tex": "(0,2,5)",
+      "word": null
+    },
+    "triples": {
+      "auxiliary": false,
+      "key": "triples",
+      "note": "",
+      "ratio": null,
+      "raw": "220",
+      "tex": "220",
+      "word": "two hundred twenty"
+    }
+  }
+}
