@@ -136,6 +136,16 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Full text of the expanded author manuscript read (Table 2). Realizable hull-size counts for 6 to 11 points compared against Rote's abstract counts."
+  - title: "Convex Hulls of Random Order Types"
+    authors:
+      - "Xavier Goaoc"
+      - "Emo Welzl"
+    id: "arXiv:2003.08456"
+    type: paper
+    location: "https://arxiv.org/abs/2003.08456"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 

@@ -41,6 +41,7 @@ Informal statements for the 11 compared declarations are in `sources/statements.
 - **Jürgen Bokowski and Bernd Sturmfels**, *"Computational Synthetic Geometry"* (`https://doi.org/10.1007/BFb0089253`, *Lecture Notes in Mathematics* 1355, Springer, 1989) — Paywalled monograph (DOI metadata and secondary literature checked only); historical background on final polynomials, not used in the Lean proof.
 - **Oswin Aichholzer and Hannes Krasser**, *"Abstract order type extension and new results on the rectilinear crossing number"* (`https://doi.org/10.1145/1064092.1064108`, *Proc. 21st Annual Symposium on Computational Geometry*, ACM, 2005, 91–98) — Full text of SoCG author copy read (Section 2, Table 1); classification of realizable order types through 11 points.
 - **Oswin Aichholzer and Hannes Krasser**, *"Abstract order type extension and new results on the rectilinear crossing number"* (`https://doi.org/10.1016/j.comgeo.2005.07.005`, *Computational Geometry* 36, 2007, 2–15) — Full text of expanded author manuscript read (Table 2); hull-size realizable order-type counts for 6 to 11 points compared against Rote's abstract counts.
+- Xavier Goaoc, Emo Welzl, "Convex Hulls of Random Order Types" ([arXiv:2003.08456](https://arxiv.org/abs/2003.08456)).
 
 ## Provenance and Review Status
 
