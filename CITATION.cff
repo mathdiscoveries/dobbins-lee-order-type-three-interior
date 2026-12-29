@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: software
 message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below."
-title: "Negative Resolution of Dobbins-Lee Question 4.5: A 12-Point Non-Realizable Simple Abstract Order Type with Exactly 3 Interior Points and a 31-Inequality Biquadratic Final Polynomial Certificate"
+title: "Dobbins-Lee Q4.5: 12-pt 3-interior non-realizable order type"
 authors:
   - family-names: "Hughes"
     given-names: "Tyler B."
