@@ -100,7 +100,8 @@ inductive IsCovector {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) : (Fin 
       IsCovector chi u → IsCovector chi v →
       IsCovector chi (fun r => if u r ≠ 0 then u r else v r)
 
-/-- A simple abstract order type (uniform rank-3 acyclic chirotope) on `Fin n`. -/
+/-- A simple abstract order type on `Fin n`: the conjunction of the seven conditions below. For
+    `n ≥ 3` this is a uniform rank-3 acyclic chirotope. The predicate also holds for `n = 0`. -/
 def IsSimpleAbstractOrderType {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) : Prop :=
   IsAlternating chi ∧
   IsSimple chi ∧

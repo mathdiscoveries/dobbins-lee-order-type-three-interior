@@ -4,7 +4,7 @@
 **Target Question:** M. G. Dobbins and S. Lee, *"Inscribable Order Types"*, *Discrete & Computational Geometry* 72 (2024) 704–727, DOI `10.1007/s00454-023-00591-0`, `arXiv:2206.01253v2` (27 Oct 2023), Section 4.3, p. 25:
 > **Question 4.5.** Are all simple abstract order types with exactly 3 interior points realizable?
 
-**Answer:** **No** (as printed in `arXiv:2206.01253v2`), witnessed by the explicit 12-point simple abstract order type `u0095_16551` and its 31-inequality biquadratic final polynomial certificate `u0095_16551.bfp`.
+**Answer:** **No** (as printed in `arXiv:2206.01253v2`), witnessed by the explicit 12-point simple abstract order type `u0095_16551` and its 31-inequality biquadratic final polynomial certificate `data/certificate.bfp` in the companion paper (formerly `data/u0095_16551.bfp`).
 
 ---
 
@@ -32,7 +32,7 @@ For a sign assignment $\chi$ on $E$, three standard combinatorial notions carry 
 
 ### The Sign Assignment `u0095_16551`
 
-The 220-character sign string `u0095_16551` (file `data/u0095_16551.str`, SHA-256 `6e56b1b6d368d008baaf5b3d1de24e5ea617f1876fa1f2dd4dc97a70ee475480`) lists the signs of all $\binom{12}{3} = 220$ sorted triples $0 \le a < b < c \le 11$ in lexicographic order (171 `+` and 49 `-`):
+The 220-character sign string `u0095_16551` (file `data/signs.str` in the companion paper, formerly `data/u0095_16551.str`, SHA-256 `6e56b1b6d368d008baaf5b3d1de24e5ea617f1876fa1f2dd4dc97a70ee475480`) lists the signs of all $\binom{12}{3} = 220$ sorted triples $0 \le a < b < c \le 11$ in lexicographic order (171 `+` and 49 `-`):
 ```text
 ++++++++++++++++++++++++-++++++-+++++--+++--++------++++++++++++++++++++++++++++++--+++--++------++++++++++++++++++++++++++--++------+++++++++++++++++++++++--+-----++++++++++++++++-----++++++++++++---+++++++---+++++++++-
 ```
@@ -120,7 +120,7 @@ Suppose $P : \mathrm{Fin}\ 12 \to \mathbb{R}^2$ realizes `u0095Chi`. For any fiv
 $$T_0 + T_1 + T_2 = 0, \qquad T_0 = [xab][xcd], \quad T_1 = -[xac][xbd], \quad T_2 = [xad][xbc].$$
 Whenever the three signs of $T_0, T_1, T_2$ (determined solely by `u0095Chi`) have a unique odd-signed term $T_{\mathrm{big}}$ and two opposite-signed terms $T_{\mathrm{small}}, T_{\mathrm{other}}$, all nonzero, it follows immediately that $|T_{\mathrm{big}}| = |T_{\mathrm{small}}| + |T_{\mathrm{other}}| > |T_{\mathrm{small}}| > 0$.
 
-The 31-line biquadratic final polynomial certificate `data/u0095_16551.bfp` (SHA-256 `b686f605f5766e59d617009ce0f915a1b92aaa4a323109835e150de49cd4d205`) specifies 31 quintuples $(x; a, b, c, d)$ with multiplicity $1$, each forcing a strict inequality $|T_{\mathrm{big}}| > |T_{\mathrm{small}}| > 0$:
+The 31-line biquadratic final polynomial certificate `data/certificate.bfp` in the companion paper (formerly `data/u0095_16551.bfp`, SHA-256 `b686f605f5766e59d617009ce0f915a1b92aaa4a323109835e150de49cd4d205`) specifies 31 quintuples $(x; a, b, c, d)$ with multiplicity $1$, each forcing a strict inequality $|T_{\mathrm{big}}| > |T_{\mathrm{small}}| > 0$:
 
 | Line | $x$ | $(a,b,c,d)$ | Signs $(T_0, T_1, T_2)$ | `big` | `small` | Strict inequality |
 |---:|---:|---|---|---:|---:|---|

@@ -293,7 +293,7 @@ private lemma tournament4_has_source
     (hpm : ∀ i j, i ≠ j → (r i j = 1 ∨ r i j = -1))
     (hno3 : ∀ i j k, i ≠ j → j ≠ k → i ≠ k → ¬ (r i j = 1 ∧ r j k = 1 ∧ r k i = 1)) :
     ∃ p : Fin 4, ∀ q : Fin 4, q ≠ p → r p q = 1 := by
-  -- First pick a source w among {1, 2, 3}
+  -- Record the edge signs and split on which of 1, 2 and 3 are beaten by 0
   have h12 := hpm 1 2 (by decide)
   have h23 := hpm 2 3 (by decide)
   have h31 := hpm 3 1 (by decide)

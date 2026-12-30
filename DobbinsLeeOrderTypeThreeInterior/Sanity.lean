@@ -15,8 +15,9 @@ import Mathlib.Tactic.NormNum
 /-!
 # Definition Sanity and Hypothesis-Satisfiability Witnesses for `DobbinsLeeOrderTypeThreeInterior`
 
-Every test is a named `theorem` referencing the frozen `Challenge.lean`
-definitions and proved using only Lean's standard axioms (zero `sorry`, zero `native_decide`).
+Every test is a named `theorem` proved using only Lean's standard axioms (zero `sorry`, zero
+`native_decide`). The definition calibration tests use the library definitions, which are stated
+identically in `Challenge.lean`.
 
 * Hypothesis-satisfiability witnesses for all 3 quantified theorems in `Challenge.lean`
   (`grassmann_plucker_det`, `threeTermGP_implies_generalGP`, `threeTermGP_implies_exchangeB2`);

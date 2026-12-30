@@ -33,7 +33,7 @@ sources:
     location: "Chapter 6 in Handbook of Discrete and Computational Geometry, 3rd ed., CRC Press, pp. 159–184 (2017); portal https://portal.fis.tum.de/en/publications/oriented-matroids/; editor-hosted full text https://www.csun.edu/~ctoth/Handbook/chap6.pdf"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "Chapter 6 (Section 6.2.3) read in full via the editor-hosted PDF. Standard reference for chirotope sign axioms, planar orientation determinants, Grassmann-Pluecker relations, and realizability; Lemmas grassmann_plucker_det, threeTermGP_implies_generalGP, and threeTermGP_implies_exchangeB2 prove the planar three-term determinant identity and uniform rank-3 chirotope axiom equivalences."
+    note: "Chapter 6 (Section 6.2.3) read in full via the editor-hosted PDF. Standard reference for chirotope sign axioms, planar orientation determinants, Grassmann-Pluecker relations, and realizability; Lemma grassmann_plucker_det proves the planar three-term determinant identity. For alternating, simple (uniform) rank-3 sign functions, threeTermGP_implies_generalGP and threeTermGP_implies_exchangeB2 prove that the three-term condition implies the general four-term condition and the exchange axiom (B2), respectively."
   - title: "On the finding of final polynomials"
     authors:
       - "Jürgen Bokowski"
@@ -64,7 +64,7 @@ sources:
     location: "arXiv:2206.01253v2, Section 4.3, Question 4.5 (p. 25)"
     relationship: background
     author_endorsement: not-contacted
-    note: "Poses Question 4.5 (arXiv:2206.01253v2, Section 4.3, p. 25, read in full; question numbering follows arXiv v2). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Scheucher announced a 12-point non-realizable uniform rank-3 oriented matroid without a biquadratic final polynomial (reported in Oriented Matroids Today DS4 v4, Section 3.4); no priority is claimed over that announcement."
+    note: "Poses Question 4.5 (arXiv:2206.01253v2, Section 4.3, p. 25, read in full; question numbering follows arXiv v2). Theorem dobbins_lee_question_4_5_false answers Question 4.5 in the negative via u0095_16551. Journal edition: Discrete & Computational Geometry 72 (2024), 704–727, https://doi.org/10.1007/s00454-023-00591-0 (paywalled and not read). Scheucher announced a 12-point non-realizable uniform rank-3 oriented matroid without a biquadratic final polynomial (reported in Oriented Matroids Today DS4 v4, Section 3.4); no priority is claimed over that announcement."
   - title: "Every non-Euclidean oriented matroid admits a biquadratic final polynomial"
     authors:
       - "Komei Fukuda"

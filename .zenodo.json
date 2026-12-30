@@ -64,7 +64,7 @@
     {
       "identifier": "https://doi.org/10.1201/9781315119601",
       "relation": "references",
-      "resource_type": "publication-article"
+      "resource_type": "publication-section"
     },
     {
       "identifier": "https://doi.org/10.37236/25",
@@ -79,7 +79,7 @@
     {
       "identifier": "https://doi.org/10.1145/1064092.1064108",
       "relation": "references",
-      "resource_type": "publication-article"
+      "resource_type": "publication-conferencepaper"
     },
     {
       "identifier": "https://doi.org/10.1016/j.comgeo.2005.07.005",

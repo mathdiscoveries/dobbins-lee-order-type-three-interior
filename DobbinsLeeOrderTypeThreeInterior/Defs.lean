@@ -104,9 +104,10 @@ inductive IsCovector {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) : (Fin 
       IsCovector chi u → IsCovector chi v →
       IsCovector chi (fun r => if u r ≠ 0 then u r else v r)
 
-/-- A simple abstract order type (uniform rank-3 acyclic chirotope) on `Fin n`,
-    requiring alternation, simplicity, 3-term GP, general 4-term GP, full exchange B2,
-    circuit acyclicity, and membership of the all-plus sign vector in the covector lattice. -/
+/-- A simple abstract order type on `Fin n`, requiring alternation, simplicity, 3-term GP,
+    general 4-term GP, full exchange B2, circuit acyclicity, and membership of the all-plus
+    sign vector in the covector lattice. For `n ≥ 3` this is a uniform rank-3 acyclic chirotope.
+    The predicate also holds for `n = 0`. -/
 def IsSimpleAbstractOrderType {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) : Prop :=
   IsAlternating chi ∧
   IsSimple chi ∧
@@ -121,9 +122,9 @@ def IsSimpleAbstractOrderType {n : ℕ} (chi : Fin n → Fin n → Fin n → Int
 def IsHullExtreme {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) (p : Fin n) : Prop :=
   ∃ q : Fin n, q ≠ p ∧ ∀ r : Fin n, r ≠ p → r ≠ q → chi p q r = 1
 
-/-- Triangle-containment definition of interiority: `p` is interior if there exist three
-    distinct other elements `a, b, c` such that `p` lies strictly on the positive side
-    of all three oriented edges of triangle `(a, b, c)`. -/
+/-- Triangle-containment definition of interiority: `p` is interior if there exist
+    pairwise distinct `a, b, c`, all different from `p`, with
+    `χ(a,b,p) = χ(b,c,p) = χ(c,a,p) = χ(a,b,c)`. -/
 def IsTriangleInterior {n : ℕ} (chi : Fin n → Fin n → Fin n → Int) (p : Fin n) : Prop :=
   ∃ a b c : Fin n,
     a ≠ b ∧ b ≠ c ∧ a ≠ c ∧ a ≠ p ∧ b ≠ p ∧ c ≠ p ∧
@@ -144,7 +145,8 @@ def HasExactlyThree {n : ℕ} (P : Fin n → Prop) : Prop :=
 
 /-! ### The explicit 12-point counterexample `u0095_16551` and near-miss control -/
 
-/-- Exact 220-character sign string `u0095_16551` (`data/u0095_16551.str`, SHA-256
+/-- Exact 220-character sign string `u0095_16551` (`data/signs.str` in the companion paper,
+    formerly `data/u0095_16551.str`, SHA-256
     `6e56b1b6d368d008baaf5b3d1de24e5ea617f1876fa1f2dd4dc97a70ee475480`), listing the
     signs of all 220 sorted triples `0 ≤ a < b < c < 12` in lexicographic order. -/
 def u0095Str : String :=

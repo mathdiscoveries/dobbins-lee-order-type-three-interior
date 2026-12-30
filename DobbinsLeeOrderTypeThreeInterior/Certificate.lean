@@ -15,7 +15,8 @@ import Mathlib.Tactic.Linarith
 # Biquadratic Final Polynomial Certificate and Non-Realizability (S2, S2-Mirror, S3)
 
 Pure-kernel verification of the 31-inequality biquadratic final polynomial
-`data/u0095_16551.bfp` (SHA-256 `b686f605f5766e59d617009ce0f915a1b92aaa4a323109835e150de49cd4d205`)
+`data/certificate.bfp` in the companion paper (formerly `data/u0095_16551.bfp`, SHA-256
+`b686f605f5766e59d617009ce0f915a1b92aaa4a323109835e150de49cd4d205`)
 proving:
 * `u0095_not_realizable` (S2): `¬ IsRealizable u0095Chi`
 * `u0095_mirror_not_realizable` (S2-Mirror): `¬ IsRealizable (negChi u0095Chi)`
@@ -56,7 +57,8 @@ def sort3 (a b c : Fin 12) : Fin 12 × Fin 12 × Fin 12 :=
     else if b.val ≤ c.val then (b, c, a)
     else (c, b, a)
 
-/-- Lexicographic comparison on `Fin 12 × Fin 12 × Fin 12` for `List.mergeSort`. -/
+/-- Lexicographic comparison on `Fin 12 × Fin 12 × Fin 12` for `insertSorted` /
+    `sortTriples`. -/
 def tripleLe (u v : Fin 12 × Fin 12 × Fin 12) : Bool :=
   if u.1.val ≠ v.1.val then decide (u.1.val ≤ v.1.val)
   else if u.2.1.val ≠ v.2.1.val then decide (u.2.1.val ≤ v.2.1.val)
@@ -77,7 +79,7 @@ theorem absDetTriple_sort3 (P : Fin 12 → ℝ × ℝ) (a b c : Fin 12) :
   · rw [orientDet_swap12, orientDet_swap23, neg_neg]
   · rw [orientDet_swap12, orientDet_swap23, orientDet_swap12, neg_neg, abs_neg]
 
-/-! ### Certificate representation and the 31 lines of `u0095_16551.bfp` -/
+/-! ### Certificate representation and the 31 lines of `certificate.bfp` -/
 
 /-- One line `1 x a b c d big small` of a biquadratic final polynomial certificate. -/
 structure CertLine where
@@ -110,7 +112,8 @@ def certLineOk (chi : Fin 12 → Fin 12 → Fin 12 → Int) (L : CertLine) : Boo
     | _ => (s2 == 1 && s0 == -1 && s1 == -1) || (s2 == -1 && s0 == 1 && s1 == 1)
   (L.big != L.small) && oddOk
 
-/-- The exact 31-line biquadratic final polynomial `data/u0095_16551.bfp`. -/
+/-- The exact 31-line biquadratic final polynomial `data/certificate.bfp` in the companion paper
+    (formerly `data/u0095_16551.bfp`). -/
 def u0095Cert : List CertLine :=
   [ ⟨7, 0, 1, 3, 5, 1, 2⟩,
     ⟨9, 0, 1, 10, 11, 2, 1⟩,
@@ -144,13 +147,15 @@ def u0095Cert : List CertLine :=
     ⟨11, 4, 6, 7, 9, 2, 0⟩,
     ⟨9, 7, 8, 10, 11, 2, 1⟩ ]
 
-/-- Flat list of the 62 sorted triples on the `big` side of `cert`. -/
+/-- The two sorted triples on the `big` side of each line of `cert`, in one flat list
+    (62 entries for the 31 lines of `u0095Cert`). -/
 def bigTriples (cert : List CertLine) : List (Fin 12 × Fin 12 × Fin 12) :=
   cert.flatMap fun L =>
     let p := lineTermPair L L.big
     [p.1, p.2]
 
-/-- Flat list of the 62 sorted triples on the `small` side of `cert`. -/
+/-- The two sorted triples on the `small` side of each line of `cert`, in one flat list
+    (62 entries for the 31 lines of `u0095Cert`). -/
 def smallTriples (cert : List CertLine) : List (Fin 12 × Fin 12 × Fin 12) :=
   cert.flatMap fun L =>
     let p := lineTermPair L L.small
