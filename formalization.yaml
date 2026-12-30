@@ -12,7 +12,7 @@ project:
 
 classification:
   arxiv: ["math.CO", "math.MG"]
-  msc2020: ["52C40", "52C30", "05B35", "68V15"]
+  msc2020: ["52C40", "52C30", "05B35"]
 
 sources:
   - title: "Dobbins-Lee Q4.5: 12-pt 3-interior non-realizable order type"
@@ -176,32 +176,32 @@ review:
   status: agent-reviewed
   reviewers:
     - "AI review systems"
-  notes: "Automated statement-fidelity assessment documented in `DobbinsLeeOrderTypeThreeInterior/fidelity.json` examined all 11 compared theorem statements (`u0095Chi_matches_str` through `nearMiss_agrees_except_9_10_11`), the 26 named specification declarations in `Challenge.lean` (25 definitions and the `IsCovector` inductive: `orientDet`, `Realizes`, `IsRealizable`, `negChi`, `IsAlternating`, `IsSimple`, `SatisfiesThreeTermGP`, `SatisfiesGeneralGP`, `SatisfiesExchangeB2`, `IsAcyclicCircuits`, `IsCovector`, `IsSimpleAbstractOrderType`, `IsHullExtreme`, `IsTriangleInterior`, `isolatingVec`, `IsCovectorExtreme`, `HasExactlyThree`, `u0095Str`, `sortedTriples12`, `renderSortedSigns`, `u0095SortedSign`, `u0095Chi`, `sameTripleSet`, `u0095NeighbourChi`, `nearMissPointsInt`, `nearMissPoints`; implementation-only helper declarations such as `CertLine`, `u0095Cert`, and `orientDetInt` are outside that specification inventory), the hypothesis-satisfiability witnesses and affirmative/negative definition calibration tests in `DobbinsLeeOrderTypeThreeInterior/Sanity.lean`, and integer/real sign-negation domain guards by comparing every formal theorem statement, quantifier, binder, and scope boundary against the informal mathematical statements (recording 11 of 11 claims as `exact` and signing off all static unary-negation flags in the claim-mapping ledger and signoffs). Mechanically, 48 explicitly listed public theorems and lemmas in `DobbinsLeeOrderTypeThreeInterior` (re-exported directly by `Solution.lean`; public definitions and structures are not queried by `#print axioms`) are checked locally via `DobbinsLeeOrderTypeThreeInterior/Verify.lean` (zero `sorry`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only, while `Challenge.lean` holds 11 intentional Palomar Comparator `sorry` placeholders); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+  notes: "Automated statement-fidelity assessment documented in `DobbinsLeeOrderTypeThreeInterior/fidelity.json` examined all 11 compared theorem statements (`u0095Chi_matches_str` through `nearMiss_agrees_except_9_10_11`), the 26 named specification declarations in `Challenge.lean` (25 definitions and the `IsCovector` inductive: `orientDet`, `Realizes`, `IsRealizable`, `negChi`, `IsAlternating`, `IsSimple`, `SatisfiesThreeTermGP`, `SatisfiesGeneralGP`, `SatisfiesExchangeB2`, `IsAcyclicCircuits`, `IsCovector`, `IsSimpleAbstractOrderType`, `IsHullExtreme`, `IsTriangleInterior`, `isolatingVec`, `IsCovectorExtreme`, `HasExactlyThree`, `u0095Str`, `sortedTriples12`, `renderSortedSigns`, `u0095SortedSign`, `u0095Chi`, `sameTripleSet`, `u0095NeighbourChi`, `nearMissPointsInt`, `nearMissPoints`; implementation-only helper declarations such as `CertLine`, `u0095Cert`, and `orientDetInt` are outside that specification inventory), and the hypothesis-satisfiability witnesses and affirmative/negative definition calibration tests in `DobbinsLeeOrderTypeThreeInterior/Sanity.lean` by comparing every formal theorem statement, quantifier, binder, and scope boundary against the informal mathematical statements (recording 11 of 11 claims as `exact`; the static footgun scan emitted zero flags, so `footgun_signoffs` is empty). Mechanically, 48 explicitly listed public theorems and lemmas in `DobbinsLeeOrderTypeThreeInterior` (re-exported directly by `Solution.lean`; public definitions and structures are not queried by `#print axioms`) are checked locally via `DobbinsLeeOrderTypeThreeInterior/Verify.lean` (zero `sorry`, zero `native_decide`, standard axioms `propext`, `Classical.choice`, `Quot.sound` only, while `Challenge.lean` holds 11 intentional Palomar Comparator `sorry` placeholders); independent Palomar Comparator verification and automated editorial review take place in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
 
 alignment:
   namespace: "DobbinsLeeOrderTypeThreeInterior"
   theorems:
     - name: "u0095Chi_matches_str"
-      informal: "Restricting u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the 220-character sign string u0095Str (Proposition 6)."
+      informal: "Restricting u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the 220-character sign string u0095Str (Proposition 6 of the companion paper)."
     - name: "grassmann_plucker_det"
-      informal: "Exact 3-term Grassmann-Pluecker determinant identity [xab][xcd] - [xac][xbd] + [xad][xbc] = 0 for all five points in R^2 (Lemma 7)."
+      informal: "Exact 3-term Grassmann-Pluecker determinant identity [xab][xcd] - [xac][xbd] + [xad][xbc] = 0 for all five points in R^2 (Lemma 7 of the companion paper)."
     - name: "threeTermGP_implies_generalGP"
-      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the general 4-term Grassmann-Pluecker condition (Lemma 8)."
+      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the general 4-term Grassmann-Pluecker condition (Lemma 8 of the companion paper)."
     - name: "threeTermGP_implies_exchangeB2"
-      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the full rank-3 chirotope exchange axiom B2 (Lemma 9)."
+      informal: "For every alternating simple rank-3 sign function on Fin n, the 3-term Grassmann-Pluecker condition implies the full rank-3 chirotope exchange axiom B2 (Lemma 9 of the companion paper)."
     - name: "u0095_is_simple_abstract_order_type"
-      informal: "u0095Chi is a simple abstract order type on Fin 12: alternating, simple, 3-term GP, general 4-term GP, exchange axiom B2, circuit-acyclic, and containing the all-plus covector (Theorem 1)."
+      informal: "u0095Chi is a simple abstract order type on Fin 12: alternating, simple, 3-term GP, general 4-term GP, exchange axiom B2, circuit-acyclic, and containing the all-plus covector (Theorem 1 of the companion paper)."
     - name: "u0095_extreme_and_interior"
-      informal: "Under all three equivalent definitions (hull-edge extremality, covector isolation, and triangle containment), u0095Chi has extreme points 0..8 and exactly 3 interior points 9, 10, 11 (Theorem 2)."
+      informal: "Under all three equivalent definitions (hull-edge extremality, covector isolation, and triangle containment), u0095Chi has extreme points 0..8 and exactly 3 interior points 9, 10, 11 (Theorem 2 of the companion paper)."
     - name: "u0095_not_realizable"
-      informal: "No 12-point configuration in R^2 realizes u0095Chi, proved via a 31-inequality biquadratic final polynomial with exact 62-factor cancellation (Theorem 3)."
+      informal: "No 12-point configuration in R^2 realizes u0095Chi, proved via a 31-inequality biquadratic final polynomial with exact 62-factor cancellation (Theorem 3 of the companion paper)."
     - name: "u0095_mirror_not_realizable"
-      informal: "No 12-point configuration in R^2 realizes the mirror image -u0095Chi (Corollary 4)."
+      informal: "No 12-point configuration in R^2 realizes the mirror image -u0095Chi (Corollary 4 of the companion paper)."
     - name: "dobbins_lee_question_4_5_false"
-      informal: "Negative resolution of Question 4.5 of Dobbins and Lee (arXiv:2206.01253v2): it is false that every simple abstract order type with exactly 3 interior points (under each of the three definitions) is realizable in R^2 (Theorem 5)."
+      informal: "Negative resolution of Question 4.5 of Dobbins and Lee (arXiv:2206.01253v2): it is false that every simple abstract order type with exactly 3 interior points (under each of the three definitions) is realizable in R^2 (Theorem 5 of the companion paper)."
     - name: "nearMiss_realizes_neighbour"
-      informal: "The explicit 12 integer points nearMissPoints realize the 1-sign-flipped neighbour u0095NeighbourChi, which is itself a valid simple abstract order type (Proposition 10)."
+      informal: "The explicit 12 integer points nearMissPoints realize the 1-sign-flipped neighbour u0095NeighbourChi, which is itself a valid simple abstract order type (Proposition 10 of the companion paper)."
     - name: "nearMiss_agrees_except_9_10_11"
-      informal: "nearMissPoints agrees in orientation with u0095Chi on 219 of 220 sorted triples, disagreeing exclusively on (9, 10, 11) where the orientation determinant is +6 vs sign -1 (Proposition 11)."
+      informal: "nearMissPoints agrees in orientation with u0095Chi on 219 of 220 sorted triples, disagreeing exclusively on (9, 10, 11) where the orientation determinant is +6 vs sign -1 (Proposition 11 of the companion paper)."
 
 acknowledgements: "Built on Lean 4 and Mathlib; mathematical background and prior work credited to Jürgen Richter-Gebert, Jürgen Bokowski, Komei Fukuda, and Michael Gene Dobbins and cited authors in sources; neighbouring results found in the full prior-work search: V. Koshelev and A. Koshka, Combinatorial Geometry of Erdős–Szekeres Type Problems: SAT/ASP Modeling and Linear Subreduction (arXiv:2604.20120, 2026)."

@@ -54,6 +54,22 @@ and value $+1$ on the remaining 171 sorted triples $a < b < c$.
 
 The statements below correspond verbatim to the theorems formalized and verified in `DobbinsLeeOrderTypeThreeInterior`.
 
+This file and the docstrings of the Lean proof files label the 11 results in their own way. `formalization.yaml`, `sources/target.md` and `sources/claims.md` use the companion paper's numbers:
+
+| Label here | Companion paper | Lean theorem |
+|---|---|---|
+| Claim C0 | Proposition 6 | `u0095Chi_matches_str` |
+| Lemma A | Lemma 7 | `grassmann_plucker_det` |
+| Lemma B | Lemma 8 | `threeTermGP_implies_generalGP` |
+| Lemma C | Lemma 9 | `threeTermGP_implies_exchangeB2` |
+| Theorem 1 | Theorem 1 | `u0095_is_simple_abstract_order_type` |
+| Theorem 2 | Theorem 2 | `u0095_extreme_and_interior` |
+| Theorem 3 | Theorem 3 | `u0095_not_realizable` |
+| Corollary 3a | Corollary 4 | `u0095_mirror_not_realizable` |
+| Theorem 4 | Theorem 5 | `dobbins_lee_question_4_5_false` |
+| Theorem 5 | Proposition 10 | `nearMiss_realizes_neighbour` |
+| Theorem 6 | Proposition 11 | `nearMiss_agrees_except_9_10_11` |
+
 ### Claim C0 (Exact String Representation)
 Restricting the alternating sign function u0095Chi to all 220 sorted triples 0 <= a < b < c < 12 in lexicographic order reproduces the exact 220-character sign string u0095_16551 character-for-character.
 

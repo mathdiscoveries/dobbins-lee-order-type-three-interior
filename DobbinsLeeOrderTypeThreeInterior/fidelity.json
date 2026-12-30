@@ -6,7 +6,7 @@
     "axiom_reports": 48,
     "compared_theorems": 11,
     "supporting": 37,
-    "note": "DobbinsLeeOrderTypeThreeInterior/Verify.lean runs #print axioms on 48 declarations: the 11 library theorems that prove the statements compared in Challenge.lean and 37 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+    "note": "DobbinsLeeOrderTypeThreeInterior/Verify.lean runs #print axioms on 48 declarations: the 11 library theorems that prove the statements compared in Challenge.lean and 37 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit. Verify.lean lists the queries explicitly. The comparison includes DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false."
   },
   "claims": [
     {
@@ -19,7 +19,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type proves every conjunct of DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType on the specified twelve labels. Distinct triples take values ±1. The proof supplies both circuit acyclicity and the all-plus covector."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_is_simple_abstract_order_type proves every conjunct of DobbinsLeeOrderTypeThreeInterior.IsSimpleAbstractOrderType for DobbinsLeeOrderTypeThreeInterior.u0095Chi on Fin 12. These are alternation, unit signs on distinct triples, both Grassmann–Plücker conditions, guarded rank-three exchange, circuit acyclicity and membership of the all-plus vector in the inductively generated covectors."
     },
     {
       "id": "C2",
@@ -31,7 +31,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior gives both extreme tests exactly below 9 and triangle containment exactly from 9 onwards. It supplies 9, 10 and 11 as distinct exhaustive witnesses for each interior test. The complementary labels are precisely 0 through 8."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_extreme_and_interior gives all three biconditionals for every label. The natural values below 9 are precisely 0 through 8. The proof supplies 9, 10 and 11 as distinct, exhaustive witnesses for triangle containment and separately for the complements of the two extremality tests."
     },
     {
       "id": "C3",
@@ -43,7 +43,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable excludes every map from the labels to real pairs. In Certificate.lean, a hypothetical realization forces strict inequalities for all 31 rows. The two lists of absolute determinant factors agree up to permutation, so multiplying gives a strict inequality of a product with itself."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable excludes every map from Fin 12 to the real plane. Under a putative realization the checked rows force a strict inequality between products of absolute determinants. Permuting the factors gives equality, a contradiction. The certificate is internal to the proof."
     },
     {
       "id": "C4",
@@ -55,7 +55,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable applies to pointwise negation on all ordered triples. Reflecting the second coordinate negates every determinant by DobbinsLeeOrderTypeThreeInterior.orientDet_reflect and would realize the original table, contradicting DobbinsLeeOrderTypeThreeInterior.u0095_not_realizable."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095_mirror_not_realizable excludes a realization of the pointwise negative on all ordered triples. Reflecting the second coordinate negates each determinant by DobbinsLeeOrderTypeThreeInterior.orientDet_reflect and would realize the original table, including its zero entries."
     },
     {
       "id": "C5",
@@ -67,7 +67,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false refutes the universal with the three counts required together. Its proof uses the same twelve-label example for all three. A universal for any individual test would imply the refuted universal by ignoring the other premises, so each reading fails."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.dobbins_lee_question_4_5_false negates the universal with all three counts required together. Any universal based on one count alone would imply that universal by ignoring the other premises. The proof uses the same counterexample on Fin 12 for all three, without assuming a general equivalence of the predicates."
     },
     {
       "id": "C6",
@@ -79,7 +79,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str proves equality with the literal DobbinsLeeOrderTypeThreeInterior.u0095Str. The nested increasing ranges and strict filter in DobbinsLeeOrderTypeThreeInterior.sortedTriples12 enumerate the 220 triples in lexicographic order. DobbinsLeeOrderTypeThreeInterior.renderSortedSigns outputs one character for each."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.u0095Chi_matches_str equates the rendered table to DobbinsLeeOrderTypeThreeInterior.u0095Str. The nested enumerations in DobbinsLeeOrderTypeThreeInterior.sortedTriples12 retain exactly a < b < c in lexicographic order. The 220 unit signs thus give the claimed characters, with no fallback character."
     },
     {
       "id": "C7",
@@ -91,7 +91,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det expands DobbinsLeeOrderTypeThreeInterior.orientDet and proves the signed sum of the three products is zero for arbitrary real plane points. Coincidences and zero determinants are allowed.",
+      "justification": "DobbinsLeeOrderTypeThreeInterior.grassmann_plucker_det proves the polynomial identity with the three indicated pairings and signs +, −, + for arbitrary real planar points. Coincident and collinear points are allowed.",
       "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.grassmann_plucker_det_nonvacuous"
     },
     {
@@ -104,7 +104,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP assumes alternation, simplicity and the three-term condition for distinct inputs. It gives the all-zero or mixed-sign alternative on every six-tuple, including repeated labels, for arbitrary natural size.",
+      "justification": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_generalGP assumes exactly alternation, simplicity and the three-term condition for the given map on any Fin n. The four signed products must all vanish or include both signs. All six labels are unrestricted, including repetitions.",
       "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_generalGP_nonvacuous"
     },
     {
@@ -117,7 +117,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2 derives DobbinsLeeOrderTypeThreeInterior.SatisfiesExchangeB2 from the three stated hypotheses for every size. When the initial product is nonzero, one of the three exchanges preserves it exactly. The two triples may overlap.",
+      "justification": "DobbinsLeeOrderTypeThreeInterior.threeTermGP_implies_exchangeB2 uses the same three premises for arbitrary n. For every ordered pair of triples with nonzero original product, one of the three exchanged products equals that product. The triples may overlap. This is the exchange formulation in the source.",
       "nonvacuous_witness": "DobbinsLeeOrderTypeThreeInteriorSanity.threeTermGP_implies_exchangeB2_nonvacuous"
     },
     {
@@ -130,7 +130,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour proves both realization on all ordered triples and the seven order-type conditions. DobbinsLeeOrderTypeThreeInterior.nearMissPoints casts the listed integer coordinates to real pairs. DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi reverses just the permutations of (9,10,11)."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.nearMiss_realizes_neighbour proves both realization by the real casts of the specified integer pairs and the full simple abstract order type predicate. DobbinsLeeOrderTypeThreeInterior.u0095NeighbourChi flips precisely the permutations of (9,10,11). Realization covers all ordered triples, including ties."
     },
     {
       "id": "C11",
@@ -142,7 +142,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11 proves the positive, negative and zero cases outside the six permutations and gives determinant 6 against sign −1 on (9,10,11). Alternation propagates disagreement to all permutations. Only one increasing triple is exceptional."
+      "justification": "DobbinsLeeOrderTypeThreeInterior.nearMiss_agrees_except_9_10_11 gives all three sign implications off the six permutations identified by DobbinsLeeOrderTypeThreeInterior.sameTripleSet, and gives determinant 6 and table value −1 at (9,10,11). Alternation carries the disagreement to every permutation. Only the displayed ordering is increasing."
     }
   ],
   "footgun_signoffs": [],

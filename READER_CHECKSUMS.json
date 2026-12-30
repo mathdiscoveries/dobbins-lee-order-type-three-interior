@@ -815,15 +815,15 @@
     },
     {
       "path": "DobbinsLeeOrderTypeThreeInterior/fidelity.json",
-      "source_sha256": "a614bc6d1e349b7a3ef861dc0d12c24110f20766cd4eee9b3a2a7a4ec50acc42",
-      "source_lines": 215,
-      "reader_sha256": "6f97095b11e38fc89d54228f96e8777cf9b3fafa5a80bd068cee0f671e9abd48",
+      "source_sha256": "cb60e84d1ce7c4e21fd6807dc2ca0e9c28b38d43540217904ad55fcb868ac2de",
+      "source_lines": 170,
+      "reader_sha256": "7865209932a4dd7d0210d66faa76b492b121b0e1949e97a5d64fd085de00c871",
       "reader_lines": 152,
       "summary": "standalone reader metadata export"
     },
     {
       "path": "DobbinsLeeOrderTypeThreeInterior/receipt.json",
-      "source_sha256": "07d40d4753ffccd37f4e818442138e30424fc9281280bee0cdcdbd32767eadc1",
+      "source_sha256": "bf4513292ff13126ada71bebf36cba0ead80d407faa7b120fa72a97e3ff565b4",
       "source_lines": 1941,
       "reader_sha256": "134ebea42b78a6280a6a8e43df1602b05a78dd53f3f51accc6a6c02224b3106b",
       "reader_lines": 1680,
@@ -839,9 +839,9 @@
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "4f1db6a783328b53e8268ae9eaa46ed0bf598b04dd5d9129f9db83b9c122a9ef",
+      "source_sha256": "2da5cdfa9f96fb02bb8b3d469065636af406f13640f1f639befb0d61c4c1b618",
       "source_lines": 207,
-      "reader_sha256": "16ec918615dd1ac59c4c32285d5109d261010bf0dac0ee05decd76bc235b8089",
+      "reader_sha256": "ede9cee9f057c89379a92c3a11919eb3fb690c92eb61e521958015603661aefb",
       "reader_lines": 207,
       "summary": "standalone reader metadata export"
     },
